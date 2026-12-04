@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>English AI</title>
+<meta name="description" content="Aprende inglés con lecciones, repaso espaciado, y pronunciación.">
+<meta name="theme-color" content="#2563eb">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta property="og:title" content="English AI"><meta property="og:description" content="Aprende inglés con lecciones y repaso espaciado.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 48 48%27%3E%3Crect width=%2748%27 height=%2748%27 rx=%2712%27 fill=%27%232563eb%27/%3E%3Cpath d=%27M10 11h22a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6H21l-8 6v-6h-3a6 6 0 0 1-6-6V17a6 6 0 0 1 6-6Z%27 fill=%27white%27 transform=%27translate(2 2) scale(.88)%27/%3E%3Cpath d=%27M38 3l1.7 4.3L44 9l-4.3 1.7L38 15l-1.7-4.3L32 9l4.3-1.7Z%27 fill=%27%23fde047%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6fc;--fg:#0f172a;--mut:#5b6677;--line:#d9dee5;--card:#fff;--ac:#2563eb;--acfg:#fff;--ok:#15803d;--bad:#b91c1c;--hero:#0f172a;--herofg:#f8fafc;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1118;--fg:#e8edf3;--mut:#9aa6b6;--line:#243040;--card:#121a24;--ac:#60a5fa;--acfg:#06142e;--ok:#4ade80;--bad:#f87171;--hero:#e8edf3;--herofg:#0b1118;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1118;--fg:#e8edf3;--mut:#9aa6b6;--line:#243040;--card:#121a24;--ac:#60a5fa;--acfg:#06142e;--ok:#4ade80;--bad:#f87171;--hero:#e8edf3;--herofg:#0b1118;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);-webkit-text-size-adjust:100%}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{--ease:cubic-bezier(.23,1,.32,1);--ring:0 0 0 1px color-mix(in srgb,var(--fg) 9%,transparent);--lift:0 1px 2px color-mix(in srgb,var(--fg) 7%,transparent),0 4px 12px -4px color-mix(in srgb,var(--fg) 10%,transparent);--r1:16px;--r2:12px;--pad:6px}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 "Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;padding-bottom:calc(120px + env(safe-area-inset-bottom,0px));-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;font-variant-numeric:tabular-nums}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+main{max-width:720px;margin:0 auto;padding:24px 18px}
+h1{font-size:1.75rem;line-height:1.15;font-weight:650;margin:0 0 6px;letter-spacing:-.03em;text-wrap:balance}
+h2{font-size:1.05rem;font-weight:600;letter-spacing:-.01em;margin:32px 0 10px;text-wrap:balance}
+h3{font-size:.95rem;font-weight:600;margin:0;letter-spacing:-.005em}
+p{margin:6px 0;text-wrap:pretty}.mut{color:var(--mut)}.sm{font-size:.875rem}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;padding:0 18px;border-radius:var(--r2);border:0;background:var(--card);box-shadow:var(--ring),var(--lift);font-weight:500;touch-action:manipulation;user-select:none;-webkit-user-select:none;transition:transform .16s var(--ease),background-color .16s var(--ease),box-shadow .16s var(--ease),color .16s var(--ease)}
+button:active:not(:disabled){transform:scale(.97)}
+button.p{background:var(--ac);color:var(--acfg);font-weight:600;box-shadow:0 0 0 1px color-mix(in srgb,var(--ac) 70%,#000),inset 0 1px 0 rgb(255 255 255/.18),0 1px 2px rgb(0 0 0/.12)}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+button:disabled{opacity:.45;cursor:default;box-shadow:var(--ring)}
+input,textarea,select{width:100%;min-height:44px;padding:10px 14px;border-radius:var(--r2);border:0;background:var(--card);box-shadow:var(--ring);transition:box-shadow .16s var(--ease)}
+input:focus,textarea:focus,select:focus{box-shadow:0 0 0 2px var(--ac)}
+textarea{resize:vertical;line-height:1.5}
+.hero{background:var(--hero);color:var(--herofg);border-radius:var(--r1);padding:calc(var(--r1) + 8px);box-shadow:inset 0 0 0 1px rgb(255 255 255/.06),0 8px 24px -12px color-mix(in srgb,var(--hero) 45%,transparent)}.hero p{opacity:.78}
+.hero button{box-shadow:none}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.row>.g{flex:1}
+.bar{height:8px;border-radius:99px;background:color-mix(in srgb,var(--fg) 9%,transparent);overflow:hidden}.bar i{display:block;height:100%;border-radius:99px;background:var(--ac)}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:14px 16px;line-height:1.4}
+.opt.ok{background:color-mix(in srgb,var(--ok) 13%,var(--card));box-shadow:0 0 0 1.5px var(--ok)}
+.opt.bad{background:color-mix(in srgb,var(--bad) 12%,var(--card));box-shadow:0 0 0 1.5px var(--bad)}
+.chip{display:inline-block;margin:4px 6px 4px 0;padding:8px 14px;min-height:40px;border-radius:99px}
+.list>*{border-top:1px solid color-mix(in srgb,var(--fg) 8%,transparent);padding:14px 0}.list>*:first-child{border-top:0}
+.wk{display:flex;align-items:flex-end;gap:8px;height:112px}.wk div{flex:1;text-align:center;font-size:.75rem;color:var(--mut);display:flex;flex-direction:column;justify-content:flex-end;height:100%}.wk i{display:block;background:color-mix(in srgb,var(--fg) 10%,transparent);border-radius:6px 6px 2px 2px;margin:3px 0}.wk i.h{background:var(--ac)}
+nav{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(10px + env(safe-area-inset-bottom,0px));width:min(calc(100% - 20px),560px);display:flex;gap:2px;padding:5px;border-radius:20px;background:color-mix(in srgb,var(--card) 82%,transparent);-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4);box-shadow:var(--ring),0 8px 28px -8px color-mix(in srgb,var(--fg) 28%,transparent);z-index:9}
+nav button{flex:1;min-height:48px;padding:0 2px;border-radius:15px;background:none;box-shadow:none;font-size:.78rem;font-weight:500;color:var(--mut)}
+nav button[aria-current=page]{color:var(--ac);font-weight:650;background:color-mix(in srgb,var(--ac) 13%,transparent)}
+.msg{padding:11px 15px;border-radius:18px;margin:8px 0;max-width:88%;white-space:pre-wrap;line-height:1.5}
+.me{background:var(--ac);color:var(--acfg);margin-left:auto;border-bottom-right-radius:6px}
+.ai{background:var(--card);box-shadow:var(--ring),var(--lift);border-bottom-left-radius:6px}
+.lock{opacity:.5}.badge-ok{display:inline-block;font-size:.8rem;font-weight:600;color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,transparent);border-radius:999px;padding:2px 10px;margin-left:4px}p .badge-ok{margin-left:0}.rec{display:flex;align-items:center;gap:14px;margin:14px 0 4px;padding:14px 16px;border-radius:18px;background:linear-gradient(135deg,color-mix(in srgb,#f59e0b 26%,transparent),color-mix(in srgb,#f97316 10%,transparent));border:1px solid color-mix(in srgb,#f59e0b 45%,transparent);box-shadow:0 6px 20px color-mix(in srgb,#f59e0b 14%,transparent)}.rec .tr{font-size:2.4rem;line-height:1;filter:drop-shadow(0 2px 6px rgba(245,158,11,.5))}.rec .rt{flex:1;min-width:0}.rec small{display:block;opacity:.8}.rec b.rn{display:block;font-size:1.7rem;line-height:1.1}.rec .bar{margin-top:8px}.rec.new{animation:recp 1.6s ease-in-out infinite}@keyframes recp{50%{box-shadow:0 0 0 6px color-mix(in srgb,#f59e0b 22%,transparent)}}@media (prefers-reduced-motion:reduce){.rec.new{animation:none}}
+.note{border-radius:var(--r2);padding:14px 16px;color:var(--mut);font-size:.9rem;background:color-mix(in srgb,var(--fg) 4%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--fg) 7%,transparent)}
+@media (hover:hover) and (pointer:fine){
+button:hover:not(:disabled){background:color-mix(in srgb,var(--card) 90%,var(--fg))}
+button.p:hover:not(:disabled){background:color-mix(in srgb,var(--ac) 90%,#000)}
+nav button:hover:not([aria-current=page]){background:color-mix(in srgb,var(--fg) 6%,transparent);color:var(--fg)}
+}
+@media (prefers-reduced-motion:no-preference){
+.bar i{transition:width .45s var(--ease)}
+.msg:last-child{animation:pop .22s var(--ease) both}
+@keyframes pop{from{opacity:0;transform:translateY(6px) scale(.98)}to{opacity:1;transform:none}}
+}
+@media (prefers-reduced-motion:reduce){button,input,textarea,select{transition:none}button:active:not(:disabled){transform:none}}
+.dash{max-width:1180px}
+.top{display:flex;justify-content:flex-end;align-items:center;gap:10px;margin:-6px 0 14px}
+.ib{width:44px;padding:0;border-radius:99px;display:grid;place-items:center}
+.av{display:flex;align-items:center;gap:10px;padding:0 14px 0 6px;border-radius:99px}
+.av span{width:32px;height:32px;border-radius:50%;background:var(--ac);color:var(--acfg);display:grid;place-items:center;font-weight:700}
+.hero2{position:relative;overflow:hidden;border-radius:24px;padding:clamp(22px,4vw,40px);color:#fff;background:linear-gradient(115deg,#0b1f55,#1e3a8a 55%,#2563eb);box-shadow:0 18px 40px -22px rgb(37 99 235/.7)}
+.hero2::before,.hero2::after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+.hero2::before{width:340px;height:340px;right:-80px;top:-120px;background:radial-gradient(circle,rgb(96 165 250/.45),transparent 70%)}
+.hero2::after{width:240px;height:240px;right:140px;bottom:-130px;background:radial-gradient(circle,rgb(255 255 255/.14),transparent 70%)}
+.hero2>*{position:relative;z-index:1}
+.hero2 h1{font-size:clamp(1.6rem,4.5vw,2.5rem);margin:0}
+.hero2 p{margin:8px 0 20px;opacity:.88;font-size:1.05rem}
+.bt{background:#2f6df6;color:#fff;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;font-weight:600;box-shadow:0 8px 18px -8px rgb(0 0 0/.5)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:16px}
+.cd{background:var(--card);border-radius:20px;padding:20px;box-shadow:var(--ring),var(--lift);min-width:0}
+.sc{display:flex;align-items:center;gap:12px;padding:16px}
+.sc b{display:block;font-size:1.45rem;line-height:1.1;letter-spacing:-.02em}
+.sc span:not(.bub){display:block;font-size:.8rem;color:var(--mut);margin-top:2px;line-height:1.3}
+.bub{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;background:var(--c,var(--ac))}
+.g3,.g2{display:grid;gap:16px;margin-top:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+@media (min-width:1100px){.g3{grid-template-columns:1.5fr 1fr 1fr}}
+.ct{font-size:1.05rem;font-weight:650;margin:0 0 14px}
+.sec{margin:26px 0 12px}
+.pg{display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+.rgw{position:relative;width:132px;height:132px;flex:none}.rgw svg{width:100%;height:100%}
+.rgw div{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.rgw b{font-size:1.6rem;line-height:1}.rgw small{color:var(--mut);font-size:.72rem}
+.ch{flex:1;min-width:180px;height:auto}
+.fl{color:#f97316;display:inline-flex}
+.big{font-size:2.4rem;line-height:1;letter-spacing:-.03em;display:block}
+.days{display:flex;justify-content:space-between;margin-top:14px;text-align:center;font-size:.75rem;color:var(--mut)}
+.days i{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;margin-top:6px;background:color-mix(in srgb,var(--fg) 9%,transparent);color:#fff}
+.days i.on{background:var(--ac);color:var(--acfg)}
+.nt{font-size:1.25rem;margin:0 0 4px}
+.wide{width:100%;display:flex;align-items:center;justify-content:center;gap:8px;margin-top:14px}
+.tools{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.tl{display:flex;align-items:center;gap:12px;text-align:left;padding:14px;min-height:76px;border-radius:18px;background:color-mix(in srgb,var(--c) 11%,var(--card))}
+.tl .tx{flex:1;min-width:0}.tl b{display:block;font-size:.95rem}.tl small{display:block;color:var(--mut);font-size:.78rem;line-height:1.3}
+.tl>.ic{color:var(--c);flex:none}
+.logo,.set{display:none}
+nav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+nav button span{font-size:.7rem}
+@media (min-width:900px){
+body:not(.nonav){padding-left:248px;padding-bottom:40px}
+nav{left:0;top:0;bottom:0;transform:none;width:248px;flex-direction:column;gap:6px;padding:22px 14px;border-radius:0;background:linear-gradient(180deg,#0c1d4d,#08122e);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none}
+nav .logo{display:flex;align-items:center;gap:10px;color:#fff;font-size:1.3rem;font-weight:700;padding:4px 10px 22px}
+nav .logo b{color:#60a5fa}
+.lm{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#3b82f6,#1d4ed8);display:grid;place-items:center;font-weight:800}
+nav button{flex:none;flex-direction:row;justify-content:flex-start;gap:14px;min-height:48px;padding:0 16px;border-radius:14px;color:#cbd5e1;font-size:.95rem}
+nav button span{font-size:.95rem}
+nav button[aria-current=page]{background:#2563eb;color:#fff}
+nav button:hover:not([aria-current=page]){background:rgb(255 255 255/.08);color:#fff}
+nav .set{display:flex;margin-top:auto}
+}
+label{display:block}
+.opt:disabled{opacity:1}
+.opt:disabled:not(.ok):not(.bad){opacity:.55}
+.hero2 .bt{color:#fff}
+@media (hover:hover) and (pointer:fine){
+.bt:hover:not(:disabled){background:#1f5ae0}
+.tl:hover:not(:disabled){background:color-mix(in srgb,var(--c) 19%,var(--card))}
+}
+.spk{display:flex;align-items:center;gap:12px;margin:14px 0}
+.spk .big{width:84px;height:84px;min-height:84px;padding:0;border-radius:24px;font-size:2rem;background:var(--ac);color:var(--acfg);box-shadow:0 4px 0 color-mix(in srgb,var(--ac) 60%,#000)}
+.spk .big:active:not(:disabled){transform:translateY(3px);box-shadow:0 1px 0 color-mix(in srgb,var(--ac) 60%,#000)}
+.spk .tur{width:52px;height:52px;min-height:52px;padding:0;border-radius:16px;font-size:1.3rem}
+.fb{margin-top:16px;border-radius:var(--r1);padding:16px 18px;background:color-mix(in srgb,var(--ok) 14%,var(--card));box-shadow:inset 0 0 0 1.5px var(--ok);color:var(--fg)}
+.fb.bad{background:color-mix(in srgb,var(--bad) 12%,var(--card));box-shadow:inset 0 0 0 1.5px var(--bad)}
+.fb .ft{display:block;font-size:1.15rem;font-weight:700;color:var(--ok)}.fb.bad .ft{color:var(--bad)}
+.fb .fa{display:flex;align-items:center;gap:10px;margin:10px 0 4px}.fb .fa span{flex:1;font-size:1.1rem;font-weight:600;line-height:1.3}
+.fb .rb{width:46px;min-height:46px;padding:0;border-radius:50%;font-size:1.15rem;flex:none}
+.fb .btn-go{width:100%;margin-top:12px}
+.pb{display:inline-flex;gap:6px;vertical-align:middle;flex:none}
+.pbb{min-height:40px;min-width:44px;padding:0 10px;border-radius:12px;line-height:1}
+.optr{display:flex;gap:8px;align-items:stretch;margin:8px 0}.optr .opt{margin:0;flex:1;width:auto}
+
+.pg{flex-wrap:nowrap;gap:16px}.rgw{width:112px;height:112px}.pgs{flex:1;min-width:0;display:grid;gap:8px}.pgs div{display:flex;align-items:baseline;gap:8px;padding:8px 12px;border-radius:12px;background:color-mix(in srgb,var(--fg) 5%,transparent)}.pgs b{font-size:1.05rem}.pgs span{font-size:.78rem;color:var(--mut)}
+.chw{margin-top:18px}.ch{width:100%;max-height:140px;display:block}.cdl{display:flex;justify-content:space-between;padding:0 1%;margin-top:4px;font-size:.7rem;color:var(--mut)}
+.rkc{--c:var(--ac)}.rkh{display:flex;align-items:center;gap:16px;margin:4px 0 16px}.rkb{position:relative;width:84px;height:84px;flex:none}.rkb svg{width:100%;height:100%}.rkb span{position:absolute;inset:0;display:grid;place-items:center;font-size:2rem}
+.rkt small{display:block;color:var(--mut);font-size:.78rem;text-transform:uppercase;letter-spacing:.06em}.rkt b{display:block;font-size:1.7rem;line-height:1.15;color:var(--c)}.rkt span{color:var(--mut);font-size:.875rem}
+.rkm{display:flex;justify-content:space-between;gap:8px;font-size:.9rem;margin:8px 0 6px}.rkc .bar i{background:var(--c)}
+.rkl{list-style:none;display:flex;gap:8px;overflow-x:auto;margin:18px -4px 0;padding:4px 4px 8px;scroll-snap-type:x proximity}.rkl li{flex:none;width:84px;scroll-snap-align:start;text-align:center;padding:10px 4px;border-radius:14px;opacity:.5;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--fg) 9%,transparent)}.rkl li span{display:grid;place-items:center;width:34px;height:34px;margin:0 auto 4px;border-radius:50%;font-size:1.1rem;background:color-mix(in srgb,var(--c) 18%,transparent);color:var(--c)}.rkl li b{display:block;font-size:.78rem}.rkl li small{font-size:.68rem;color:var(--mut)}.rkl li.dn{opacity:.85}.rkl li.cur{opacity:1;background:color-mix(in srgb,var(--c) 14%,transparent);box-shadow:inset 0 0 0 2px var(--c)}.rkl li.cur span,.rkl li.dn span{background:var(--c);color:#fff}
+.xpt{font-size:.95rem;margin:16px 0 8px}.xpg{display:grid;grid-template-columns:1fr 1fr;gap:8px}.xpg div{display:flex;flex-direction:column;gap:2px;padding:10px 12px;border-radius:12px;background:color-mix(in srgb,var(--fg) 5%,transparent)}.xpg b{color:var(--c);font-size:1.05rem}.xpg span{font-size:.78rem;color:var(--mut);line-height:1.3}
+
+.auth{max-width:420px;padding-top:36px;position:relative}.auth::before{content:"";position:absolute;inset:-60px -40px auto;height:360px;z-index:-1;background:radial-gradient(60% 70% at 50% 0,color-mix(in srgb,var(--ac) 28%,transparent),transparent 70%);pointer-events:none}
+.ah{text-align:center;margin-bottom:22px}.al{display:inline-grid;place-items:center;width:76px;height:76px;border-radius:22px;background:linear-gradient(135deg,#60a5fa,#1d4ed8);color:#fff;font-weight:800;font-size:1.9rem;box-shadow:0 10px 28px -6px rgba(37,99,235,.65),inset 0 1px 0 rgba(255,255,255,.3)}.ah h1{margin:16px 0 4px;font-size:2rem;letter-spacing:-.03em}.ah p{color:var(--mut);margin:0 auto;max-width:300px}
+.ach{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:14px}.ach span{font-size:.75rem;padding:5px 10px;border-radius:999px;background:color-mix(in srgb,var(--ac) 12%,transparent);color:var(--fg)}
+.ac2{padding:22px}.at{font-size:1.15rem;margin:0 0 14px}.fld{display:block;font-size:.85rem;font-weight:600;margin-top:12px}.fw{position:relative;display:block;margin-top:6px}.fw>svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--mut);pointer-events:none}.fw input{width:100%;padding-left:44px;padding-right:48px;font-weight:400}
+.auth button.eye{position:absolute;right:4px;top:50%;transform:translateY(-50%);min-height:40px;width:40px;padding:0;border:0;background:none;box-shadow:none;color:var(--mut);display:grid;place-items:center}
+.auth button.lnk{min-height:36px;padding:0 6px;border:0;background:none;box-shadow:none;color:var(--ac);font-weight:600}.auth button.lnk:hover{text-decoration:underline;background:none}
+.auth #lg{margin-top:8px;min-height:50px;font-size:1rem}.af{text-align:center;margin-top:10px;line-height:1.45}
+
+.bm{display:inline-flex;align-items:center;gap:8px;flex:none}.bm b{font-size:1.05rem;letter-spacing:-.02em}.bi{display:grid;place-items:center;width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,#60a5fa,#1d4ed8);box-shadow:0 4px 12px -3px rgba(37,99,235,.6)}
+.top #syn{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media (max-width:420px){.bm b{display:none}}
+.dw.g{color:var(--ok);font-weight:600}.dw.b{color:var(--bad);font-weight:600;text-decoration:underline wavy;text-underline-offset:3px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<nav id="nav" aria-label="Principal"></nav>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script>
+"use strict";
+var LV=["A1","A2","B1","B2","C1","C2"];
+var C={
+A1:[
+{id:"a1-1",t:"Saludos y presentaciones",o:"Saludar y decir tu nombre",w:[["hello","hola"],["goodbye","adiós"],["please","por favor"],["thank you","gracias"],["name","nombre"]],s:[["My name is Ana","Mi nombre es Ana"],["Nice to meet you","Mucho gusto"],["How are you today","Cómo estás hoy"]]},
+{id:"a1-2",t:"Familia y objetos",o:"Hablar de tu familia con el verbo to be",w:[["mother","madre"],["father","padre"],["brother","hermano"],["house","casa"],["book","libro"]],s:[["She is my sister","Ella es mi hermana"],["This is my house","Esta es mi casa"],["They are my parents","Ellos son mis padres"]]},
+{id:"a1-3",t:"Presente simple",o:"Describir hábitos con el presente simple",w:[["eat","comer"],["work","trabajar"],["study","estudiar"],["water","agua"],["morning","por la mañana"]],s:[["I work every day","Trabajo todos los días",["Every day I work"]],["He eats breakfast at seven","Él desayuna a las siete"],["We study English","Estudiamos inglés"]]}],
+A2:[
+{id:"a2-1",t:"Rutinas y pasado simple",o:"Contar qué hiciste ayer",w:[["yesterday","ayer"],["travel","viajar"],["buy","comprar"],["weekend","fin de semana"],["early","temprano"]],s:[["I visited my aunt yesterday","Ayer visité a mi tía",["Yesterday I visited my aunt"]],["She bought a new phone","Ella compró un teléfono nuevo"],["We traveled last summer","Viajamos el verano pasado",["Last summer we traveled"]]]},
+{id:"a2-2",t:"Planes y futuro",o:"Hablar de planes con going to y will",w:[["tomorrow","mañana"],["plan","plan"],["ticket","boleto"],["maybe","quizás"],["weather","clima"]],s:[["I am going to visit Peru","Voy a visitar Perú",["I am going to visit Peru"]],["It will rain tomorrow","Mañana lloverá"],["Are you going to come","Vas a venir"]]}],
+B1:[
+{id:"b1-1",t:"Experiencias y opiniones",o:"Usar el presente perfecto y dar opiniones",w:[["experience","experiencia"],["opinion","opinión"],["agree","estar de acuerdo"],["already","ya"],["career","carrera profesional"]],s:[["I have never tried sushi","Nunca he probado el sushi"],["In my opinion it is a good idea","En mi opinión es una buena idea"],["She has worked here since 2020","Ella trabaja aquí desde 2020"]]},
+{id:"b1-2",t:"Trabajo y estudios",o:"Describir situaciones laborales y universitarias",w:[["deadline","fecha límite"],["meeting","reunión"],["improve","mejorar"],["degree","título universitario"],["schedule","horario"]],s:[["We must finish before the deadline","Debemos terminar antes de la fecha límite"],["I would like to improve my English","Me gustaría mejorar mi inglés"],["The meeting starts at nine","La reunión empieza a las nueve"]]}],
+B2:[
+{id:"b2-1",t:"Causas y consecuencias",o:"Hablar de causas, consecuencias y condiciones",w:[["consequence","consecuencia"],["increase","aumento"],["reduce","reducir"],["environment","medio ambiente"],["although","aunque"]],s:[["If prices rise, fewer people will buy","Si los precios suben, menos personas comprarán"],["The project was delayed because of the weather","El proyecto se retrasó por el clima"],["I wish I had more time to travel","Ojalá tuviera más tiempo para viajar"]]},
+{id:"b2-2",t:"Argumentos y comparaciones",o:"Defender una postura y comparar ideas",w:[["argue","argumentar"],["evidence","evidencia"],["benefit","beneficio"],["claim","afirmación"],["however","sin embargo"]],s:[["She argued that remote work saves time","Ella argumentó que el trabajo remoto ahorra tiempo"],["The results were better than we expected","Los resultados fueron mejores de lo que esperábamos"],["Not everyone agrees with this approach","No todos están de acuerdo con este enfoque"]]}],
+C1:[
+{id:"c1-1",t:"Matices y argumentación",o:"Expresar matices y razonar con precisión",w:[["nuance","matiz"],["implication","implicación"],["justify","justificar"],["acknowledge","reconocer"],["consistent","constante"]],s:[["The report fails to address the underlying causes","El informe no aborda las causas de fondo"],["Had I known earlier, I would have acted differently","De haberlo sabido antes, habría actuado de otra manera"],["It is widely acknowledged that the policy needs revision","Se reconoce ampliamente que la política necesita revisión"]]},
+{id:"c1-2",t:"Estrategia y trabajo",o:"Debatir planes, riesgos y viabilidad",w:[["strategy","estrategia"],["stakeholder","parte interesada"],["leverage","aprovechar"],["feasible","viable"],["constraint","limitación"]],s:[["We need to weigh the risks before committing","Debemos sopesar los riesgos antes de comprometernos"],["The plan seems feasible given our budget","El plan parece viable dado nuestro presupuesto"],["Not only did they agree, but they also offered help","No solo estuvieron de acuerdo, sino que además ofrecieron ayuda"]]}],
+C2:[
+{id:"c2-1",t:"Precisión y registro formal",o:"Usar un registro formal y preciso",w:[["ubiquitous","omnipresente"],["mitigate","mitigar"],["scrutiny","escrutinio"],["ambivalent","ambivalente"],["pragmatic","pragmático"]],s:[["Notwithstanding the objections, the committee approved the proposal","A pesar de las objeciones, el comité aprobó la propuesta"],["Seldom has a decision been so widely debated","Rara vez una decisión ha sido tan debatida"],["Her argument, though elegant, rests on a flawed premise","Su argumento, aunque elegante, se basa en una premisa errónea"]]},
+{id:"c2-2",t:"Argumentación avanzada",o:"Analizar y matizar ideas complejas",w:[["inherent","inherente"],["plausible","plausible"],["circumvent","eludir"],["advocate","defender"],["fluctuate","fluctuar"]],s:[["The findings were by no means conclusive","Los hallazgos no fueron en absoluto concluyentes"],["Were it not for his support, the project would have failed","De no ser por su apoyo, el proyecto habría fracasado"],["They sought to reconcile two conflicting interpretations","Buscaron conciliar dos interpretaciones opuestas"]]}]
+};
+C.A1.push({id:"a1-4",t:"Comida y bebida",o:"Pedir comida y bebida",w:[["coffee","café"],["bread","pan"],["milk","leche"],["apple","manzana"],["hungry","hambriento"]],s:[["I want a coffee","Quiero un café"],["She drinks milk","Ella toma leche"],["Are you hungry","Tienes hambre"]]},{id:"a1-5",t:"Números y la hora",o:"Decir la hora y contar",w:[["time","hora"],["number","número"],["today","hoy"],["night","noche"],["clock","reloj"]],s:[["What time is it","Qué hora es"],["It is half past two","Son las dos y media"],["I have three books","Tengo tres libros"]]});
+C.A2.push({id:"a2-3",t:"Compras y precios",o:"Comprar y preguntar precios",w:[["price","precio"],["cheap","barato"],["expensive","caro"],["size","talla"],["pay","pagar"]],s:[["How much is this shirt","Cuánto cuesta esta camisa"],["It is too expensive","Es demasiado caro"],["Can I pay by card","Puedo pagar con tarjeta"]]},{id:"a2-4",t:"Comparar y describir",o:"Comparar personas y cosas",w:[["taller","más alto"],["faster","más rápido"],["beautiful","hermoso"],["difficult","difícil"],["same","mismo"]],s:[["My brother is taller than me","Mi hermano es más alto que yo"],["This test is more difficult","Esta prueba es más difícil"],["She is the best student","Ella es la mejor estudiante"]]});
+C.B1.push({id:"b1-3",t:"Viajes y problemas",o:"Resolver problemas al viajar",w:[["delay","retraso"],["luggage","equipaje"],["reservation","reserva"],["complain","quejarse"],["refund","reembolso"]],s:[["My flight was delayed","Mi vuelo se retrasó"],["I made a reservation online","Hice una reserva en línea"],["I would like a refund","Me gustaría un reembolso"]]});
+C.B2.push({id:"b2-3",t:"Tecnología y sociedad",o:"Debatir sobre tecnología",w:[["device","dispositivo"],["privacy","privacidad"],["rely on","depender de"],["trend","tendencia"],["challenge","desafío"]],s:[["People rely on their phones too much","La gente depende demasiado del celular"],["Privacy has become a major concern","La privacidad es una gran preocupación"],["If I were you, I would back up my files","Yo en tu lugar respaldaría mis archivos"]]});
+C.C1.push({id:"c1-3",t:"Análisis y opinión",o:"Analizar y valorar argumentos",w:[["undermine","socavar"],["subtle","sutil"],["comprehensive","exhaustivo"],["outweigh","superar"],["rationale","fundamento"]],s:[["The benefits far outweigh the costs","Los beneficios superan con creces los costos"],["Little did we know how serious it was","No sabíamos lo grave que era"],["The rationale behind it is questionable","El fundamento es cuestionable"]]});
+C.C2.push({id:"c2-3",t:"Retórica y estilo",o:"Dominar estilo y retórica",w:[["eloquent","elocuente"],["concede","conceder"],["meticulous","meticuloso"],["resilient","resiliente"],["tenuous","tenue"]],s:[["He conceded that the evidence was tenuous","Concedió que la evidencia era débil"],["Rarely does one encounter such meticulous work","Rara vez se ve un trabajo tan meticuloso"],["Her prose is as eloquent as it is precise","Su prosa es tan elocuente como precisa"]]});
+C.A1.push({"id": "a1-6", "t": "Colores y ropa", "o": "Describir colores y ropa", "w": [["red", "rojo"], ["blue", "azul"], ["shirt", "camisa"], ["shoes", "zapatos"], ["dress", "vestido"]], "s": [["I like your blue shirt", "Me gusta tu camisa azul"], ["She has red shoes", "Ella tiene zapatos rojos"], ["His dress is new", "Su vestido es nuevo"]]},{"id": "a1-7", "t": "Lugares de la ciudad", "o": "Preguntar dónde están los lugares", "w": [["school", "escuela"], ["park", "parque"], ["street", "calle"], ["shop", "tienda"], ["left", "izquierda"]], "s": [["Where is the school", "Dónde está la escuela"], ["The park is on the left", "El parque está a la izquierda"], ["I walk to the shop", "Camino a la tienda"]]});
+C.A2.push({"id": "a2-5", "t": "Salud y cuerpo", "o": "Explicar cómo te sientes", "w": [["headache", "dolor de cabeza"], ["doctor", "médico"], ["medicine", "medicina"], ["tired", "cansado"], ["sick", "enfermo"]], "s": [["I have a headache", "Tengo dolor de cabeza"], ["You should see a doctor", "Deberías ver a un médico"], ["She felt tired all day", "Ella se sintió cansada todo el día"]]},{"id": "a2-6", "t": "Trabajo y profesiones", "o": "Hablar de tu trabajo", "w": [["job", "trabajo"], ["boss", "jefe"], ["salary", "sueldo"], ["office", "oficina"], ["colleague", "colega"]], "s": [["My boss is very kind", "Mi jefe es muy amable"], ["I work in an office", "Trabajo en una oficina"], ["He is looking for a new job", "Él busca un nuevo trabajo"]]},{"id": "a2-7", "t": "Casa y vecindario", "o": "Describir tu casa y tu barrio", "w": [["kitchen", "cocina"], ["bedroom", "dormitorio"], ["neighbor", "vecino"], ["rent", "alquiler"], ["apartment", "departamento"]], "s": [["We live in a small apartment", "Vivimos en un departamento pequeño"], ["My neighbor has a dog", "Mi vecino tiene un perro"], ["The rent is cheaper here", "El alquiler es más barato aquí"]]});
+C.B1.push({"id": "b1-4", "t": "Salud y estilo de vida", "o": "Hablar de hábitos saludables", "w": [["habit", "hábito"], ["exercise", "ejercicio"], ["diet", "dieta"], ["stress", "estrés"], ["sleep", "dormir"]], "s": [["I try to exercise three times a week", "Intento hacer ejercicio tres veces por semana"], ["You should sleep more", "Deberías dormir más"], ["Stress can affect your health", "El estrés puede afectar tu salud"]]},{"id": "b1-5", "t": "Planes y decisiones", "o": "Sugerir, preferir y decidir", "w": [["decision", "decisión"], ["suggest", "sugerir"], ["prefer", "preferir"], ["consider", "considerar"], ["option", "opción"]], "s": [["I suggest we leave early", "Sugiero que salgamos temprano"], ["She is considering a new job", "Ella está considerando un nuevo trabajo"], ["I would rather stay home", "Prefiero quedarme en casa"]]},{"id": "b1-6", "t": "Medios y noticias", "o": "Comentar noticias", "w": [["news", "noticias"], ["headline", "titular"], ["reporter", "periodista"], ["source", "fuente"], ["rumor", "rumor"]], "s": [["I read the news every morning", "Leo las noticias cada mañana"], ["The reporter interviewed the mayor", "El periodista entrevistó al alcalde"], ["Where did you hear that", "Dónde escuchaste eso"]]},{"id": "b1-7", "t": "Condicionales y consejos", "o": "Dar consejos y hablar de situaciones hipotéticas", "w": [["advice", "consejo"], ["mistake", "error"], ["regret", "arrepentirse"], ["chance", "oportunidad"], ["solve", "resolver"]], "s": [["If I had more time I would study more", "Si tuviera más tiempo estudiaría más"], ["Take my advice and apply today", "Sigue mi consejo y postula hoy"], ["We solved the problem together", "Resolvimos el problema juntos"]]});
+C.B2.push({"id": "b2-4", "t": "Medio ambiente", "o": "Debatir sobre el medio ambiente", "w": [["pollution", "contaminación"], ["renewable", "renovable"], ["waste", "desperdicio"], ["climate", "clima"], ["sustainable", "sostenible"]], "s": [["Pollution has increased in big cities", "La contaminación ha aumentado en las grandes ciudades"], ["We should invest in renewable energy", "Deberíamos invertir en energía renovable"], ["Reducing waste is everyone's responsibility", "Reducir el desperdicio es responsabilidad de todos"]]},{"id": "b2-5", "t": "Economía y negocios", "o": "Hablar de negocios y mercado", "w": [["profit", "ganancia"], ["invest", "invertir"], ["demand", "demanda"], ["budget", "presupuesto"], ["competitor", "competidor"]], "s": [["The company made a record profit", "La empresa obtuvo una ganancia récord"], ["Demand for the product keeps growing", "La demanda del producto sigue creciendo"], ["We had to cut the budget", "Tuvimos que recortar el presupuesto"]]},{"id": "b2-6", "t": "Educación y aprendizaje", "o": "Opinar sobre la educación", "w": [["curriculum", "plan de estudios"], ["assess", "evaluar"], ["skill", "habilidad"], ["achievement", "logro"], ["tuition", "matrícula"]], "s": [["Schools should teach practical skills", "Las escuelas deberían enseñar habilidades prácticas"], ["Her achievements are impressive", "Sus logros son impresionantes"], ["The tuition fees rose again", "La matrícula subió otra vez"]]},{"id": "b2-7", "t": "Relaciones y conflictos", "o": "Hablar de conflictos y soluciones", "w": [["misunderstanding", "malentendido"], ["apologize", "disculparse"], ["resolve", "solucionar"], ["trust", "confianza"], ["tension", "tensión"]], "s": [["It was just a misunderstanding", "Fue solo un malentendido"], ["He apologized for being late", "Se disculpó por llegar tarde"], ["Trust takes years to build", "La confianza toma años en construirse"]]});
+C.C1.push({"id": "c1-4", "t": "Ciencia e investigación", "o": "Discutir estudios y resultados", "w": [["hypothesis", "hipótesis"], ["breakthrough", "avance"], ["sample", "muestra"], ["bias", "sesgo"], ["validate", "validar"]], "s": [["The study tested a bold hypothesis", "El estudio puso a prueba una hipótesis audaz"], ["Researchers announced a major breakthrough", "Los investigadores anunciaron un avance importante"], ["The results may reflect sampling bias", "Los resultados podrían reflejar un sesgo de muestreo"]]},{"id": "c1-5", "t": "Política y sociedad", "o": "Analizar temas sociales", "w": [["legislation", "legislación"], ["reform", "reforma"], ["inequality", "desigualdad"], ["welfare", "bienestar social"], ["campaign", "campaña"]], "s": [["The government proposed sweeping reforms", "El gobierno propuso reformas de gran alcance"], ["Inequality continues to widen", "La desigualdad sigue aumentando"], ["The campaign focused on healthcare", "La campaña se centró en la salud"]]},{"id": "c1-6", "t": "Reuniones y negociación", "o": "Negociar y llegar a acuerdos", "w": [["negotiate", "negociar"], ["compromise", "ceder"], ["concession", "concesión"], ["deadlock", "punto muerto"], ["proposal", "propuesta"]], "s": [["Both sides refused to compromise", "Ambas partes se negaron a ceder"], ["The talks ended in deadlock", "Las conversaciones terminaron en punto muerto"], ["We are prepared to make concessions", "Estamos dispuestos a hacer concesiones"]]},{"id": "c1-7", "t": "Certeza y duda", "o": "Expresar seguridad y dudas", "w": [["presumably", "presumiblemente"], ["reluctant", "reacio"], ["skeptical", "escéptico"], ["assume", "suponer"], ["hesitate", "dudar"]], "s": [["I am skeptical about these figures", "Soy escéptico sobre estas cifras"], ["She was reluctant to speak up", "Era reacia a hablar"], ["Don't hesitate to ask for help", "No dudes en pedir ayuda"]]});
+C.C2.push({"id": "c2-4", "t": "Literatura y crítica", "o": "Comentar obras literarias", "w": [["allegory", "alegoría"], ["narrative", "narrativa"], ["poignant", "conmovedor"], ["subvert", "subvertir"], ["vividly", "vívidamente"]], "s": [["The novel is a poignant allegory of exile", "La novela es una conmovedora alegoría del exilio"], ["The author subverts traditional narrative form", "La autora subvierte la forma narrativa tradicional"], ["Few works capture grief so vividly", "Pocas obras capturan el duelo tan vívidamente"]]},{"id": "c2-5", "t": "Filosofía y ética", "o": "Debatir dilemas éticos", "w": [["dilemma", "dilema"], ["ethical", "ético"], ["obligation", "obligación"], ["contend", "sostener"], ["paradox", "paradoja"]], "s": [["It poses a genuine ethical dilemma", "Plantea un auténtico dilema ético"], ["Some contend that duty outweighs desire", "Algunos sostienen que el deber supera al deseo"], ["The paradox remains unresolved", "La paradoja sigue sin resolverse"]]},{"id": "c2-6", "t": "Economía global", "o": "Analizar mercados y políticas", "w": [["volatile", "volátil"], ["austerity", "austeridad"], ["subsidy", "subsidio"], ["stagnation", "estancamiento económico"], ["hedge", "cubrirse"]], "s": [["Markets remained volatile throughout the year", "Los mercados se mantuvieron volátiles todo el año"], ["Austerity measures sparked widespread protests", "Las medidas de austeridad provocaron protestas generalizadas"], ["The subsidy was withdrawn without warning", "El subsidio fue retirado sin previo aviso"]]},{"id": "c2-7", "t": "Ironía y matiz", "o": "Usar ironía y tono con precisión", "w": [["irony", "ironía"], ["understatement", "atenuación"], ["lament", "lamentar"], ["scathing", "mordaz"], ["candid", "franco"]], "s": [["His scathing review left no room for doubt", "Su reseña mordaz no dejó lugar a dudas"], ["She was refreshingly candid about her failures", "Fue refrescantemente franca sobre sus fracasos"], ["It is a bitter irony that he never saw it", "Es una amarga ironía que nunca lo viera"]]});
+var PL_LEVELS=["A1","A2","B1","B2","C1","C2"];
+var PL_HISTORY_KEY="englishai.placement.history.v2";
+var PL_USED=[];
+try{PL_USED=JSON.parse(localStorage.getItem(PL_HISTORY_KEY)||"[]")}catch(e){PL_USED=[]}
+var PL_WORDS={
+A1:[["usually","normalmente"],["often","a menudo"],["quiet","tranquilo"],["busy","ocupado"],["borrow","pedir prestado"],["arrive","llegar"],["choose","elegir"],["carry","llevar"]],
+A2:[["carefully","cuidadosamente"],["crowded","lleno de gente"],["although","aunque"],["improve","mejorar"],["decide","decidir"],["return","regresar"],["cheap","barato"],["healthy","saludable"]],
+B1:[["achieve","lograr"],["avoid","evitar"],["likely","probable"],["instead","en lugar de"],["require","requerir"],["experience","experiencia"],["purpose","propósito"],["manage","lograr manejar"]],
+B2:[["convey","transmitir"],["reliable","fiable"],["despite","a pesar de"],["aware","consciente"],["outcome","resultado"],["approach","enfoque"],["significant","significativo"],["eventually","finalmente"]],
+C1:[["subtle","sutil"],["compelling","convincente"],["reluctant","reacio"],["undermine","debilitar"],["ambiguous","ambiguo"],["thorough","minucioso"],["presumably","presumiblemente"],["contemplate","contemplar"]],
+C2:[["exacerbate","agravar"],["pervasive","generalizado"],["scrutinize","examinar minuciosamente"],["unequivocal","inequívoco"],["discerning","perspicaz"],["quintessential","representativo"],["tenuous","débil"],["ostensible","aparente"]]
+};
+var PL_SPEAK={
+A1:["Nice to meet you","My name is Ana","Where is the station","Good morning","I like coffee","water"],
+A2:["I visited my aunt yesterday","What time does the bus leave","We are going to travel tomorrow","The weather is better today","comfortable"],
+B1:["I have never tried sushi","I would like to improve my English","She has worked here since 2020","We must finish before the deadline","vegetable"],
+B2:["The project was delayed because of the weather","Not everyone agrees with this approach","The results were better than we expected","I wish I had more time to travel"],
+C1:["The report fails to address the underlying causes","It is widely acknowledged that the policy needs revision","We need to weigh the risks before committing"],
+C2:["Notwithstanding the objections, the committee approved the proposal","The findings were by no means conclusive","Her argument rests on a flawed premise"]
+};
+var PL_SPEAK_AT=[4,9,14,19];
+var PL_NAMES=["Maya","Leo","Sofia","Daniel","Ava","Noah","Lucia","Oliver","Camila","Ethan","Isabella","Mateo"];
+var PL_PLACES=["the library","a small café","the station","the university","the office","the supermarket","the park","the airport","the museum","a friend's house"];
+var PL_ACTS=["study English","prepare dinner","take the bus","finish a project","call a friend","visit the doctor","buy groceries","practice the guitar"];
+var PL_VERBS=[["go","went","gone","going",null],["see","saw","seen","seeing","a good movie"],["buy","bought","bought","buying","a ticket"],["take","took","taken","taking","a photo"],["write","wrote","written","writing","an email"],["make","made","made","making","coffee"],["eat","ate","eaten","eating","lunch"],["come","came","come","coming",null]];
+function plPick(a){return a[Math.floor(Math.random()*a.length)]}
+function plDistractors(answer,pool){return shuf(Array.from(new Set(pool.filter(function(x){return x!==answer}))).slice(0,24)).slice(0,3)}
+function plIng(p){var w=p.split(" "),m={study:"studying",prepare:"preparing",take:"taking",finish:"finishing",call:"calling",visit:"visiting",buy:"buying",practice:"practicing"};return (m[w[0]]||w[0]+"ing")+(w.length>1?" "+w.slice(1).join(" "):"")}
+function plThird(p){var w=p.split(" "),m={study:"studies",take:"takes",finish:"finishes",call:"calls",visit:"visits",buy:"buys",practice:"practices",prepare:"prepares"};return (m[w[0]]||w[0]+"s")+(w.length>1?" "+w.slice(1).join(" "):"")}
+function plQuestion(level){
+ var ix=PL_LEVELS.indexOf(level),name=plPick(PL_NAMES),place=plPick(PL_PLACES),act=plPick(PL_ACTS),v=plPick(PL_VERBS),q,ans,pool,skill="grammar",ex,m;
+ if(ix===0){
+  var subject=plPick(["I","You","He","She","We","They"]),third=subject==="He"||subject==="She",be=subject==="I"?"am":third?"is":"are";
+  m=Math.floor(Math.random()*3);
+  if(m===0){
+   if(Math.random()<.5){q="My name ___ "+name+".";ans="is";ex="Con “my name” (tercera persona singular) usamos “is”."}
+   else{q=subject+" ___ at "+place+".";ans=be;ex="Con “"+subject+"” usamos “"+be+"” del verbo to be."}
+   pool=["is","are","am","be"];
+  }else if(m===1){
+   q=subject+" ___ every morning.";ans=third?plThird(act):act;
+   pool=[ans,third?act:plThird(act),plIng(act),"is "+act];ex="En presente simple, con he/she/it el verbo lleva -s o -es; con los demás sujetos va en forma base."
+  }else{
+   q="Choose the grammatically correct sentence.";ans=name+" is at "+place+".";
+   pool=[ans,name+" are at "+place+".",name+" at is "+place+".",name+" am at "+place+"."];skill="context";ex="Con un nombre singular usamos “is”, y “at” indica ubicación."
+  }
+ }else if(ix===1){
+  m=Math.floor(Math.random()*3);
+  if(m===0){
+   var obj=v[4]===null?"to "+place:v[4],pp=(v[2]!==v[1]&&v[2]!==v[0])?v[2]:v[3];
+   q="Yesterday, "+name+" ___ "+obj+".";ans=v[1];pool=[v[1],v[0],pp,v[0]+(v[0].slice(-1)==="e"?"d":"ed")];ex="Con “yesterday” usamos pasado simple; aquí la forma correcta es “"+v[1]+"”."
+  }else if(m===1){q="This bag costs $20; that one costs $35. This bag is ___ than that one.";ans="cheaper";pool=[ans,"cheap","the cheapest","as cheap"];ex="Para comparar dos cosas usamos el comparativo: adjetivo + -er, o “more”."}
+  else{q=name+" is going to ___ tomorrow.";ans=act;pool=[act,plIng(act),"to "+act,"is "+act];ex="Después de “going to” usamos el verbo en forma base."}
+ }else if(ix===2){
+  m=Math.floor(Math.random()*3);
+  if(m===0){q="I have lived here ___ 2021.";ans="since";pool=["since","for","during","from"];ex="“Since” introduce el punto de inicio; “for” expresa duración."}
+  else if(m===1){q="If I ___ more free time, I would learn another language.";ans="had";pool=["had","have","will have","would have"];ex="En el segundo condicional, la cláusula con if usa pasado simple."}
+  else{q="She ___ the report already, so we can send it.";ans="has finished";pool=["has finished","finished","has finish","is finish"];ex="“Already” suele acompañar al present perfect para una acción completada."}
+ }else if(ix===3){
+  m=Math.floor(Math.random()*3);
+  if(m===0){q="The new bridge ___ next year.";ans="will be completed";pool=["will be completed","will complete","is completing","has complete"];ex="La voz pasiva se forma con be + participio pasado."}
+  else if(m===1){q="He denied ___ the confidential email.";ans="having sent";pool=["having sent","to send","send","sent"];ex="“Deny” se construye con gerundio; “having sent” enfatiza que ocurrió antes."}
+  else{q="Although the task was difficult, she managed ___ it.";ans="to complete";pool=["to complete","completing","complete","completed"];ex="“Manage” va seguido de to + infinitivo."}
+ }else if(ix===4){
+  m=Math.floor(Math.random()*3);
+  if(m===0){q="Rarely ___ such a convincing argument.";ans="have I heard";pool=["have I heard","I have heard","did I heard","I heard"];ex="Con “rarely” al inicio se usa inversión: auxiliar + sujeto + verbo."}
+  else if(m===1){q="The proposal was rejected, ___ surprised the entire team.";ans="which";pool=["which","what","that it","who"];ex="“Which” puede referirse a toda la idea anterior."}
+  else{q="The evidence was so ___ that the committee changed its decision.";ans="compelling";pool=["compelling","compelled","compulsion","compel"];ex="“Compelling” significa convincente o persuasivo."}
+ }else{
+  m=Math.floor(Math.random()*3);
+  if(m===0){q="Had the data been reviewed earlier, the error ___ avoided.";ans="might have been";pool=["might have been","might be","would avoid","had been"];ex="Es una inversión del tercer condicional: modal + have + participio, en pasiva."}
+  else if(m===1){q="The policy's effects were not merely temporary; they were ___.";ans="pervasive";pool=["pervasive","pervaded","pervasion","pervasively"];ex="“Pervasive” es un adjetivo que describe algo extendido por muchas áreas."}
+  else{q="Her conclusion was ___; no reasonable alternative interpretation remained.";ans="unequivocal";pool=["unequivocal","tentative","tenuous","ambivalent"];ex="“Unequivocal” significa claro y sin ambigüedad."}
+ }
+ var audioSentence=null;
+ if(Math.random()<.12){
+  audioSentence=name+" wants to "+act+" today.";
+  q="Listening: listen and choose the activity you hear.";
+  ans=act;pool=PL_ACTS;skill="listening";ex="Escucha la actividad que aparece en la oración y selecciónala."
+ }else if(Math.random()<.22){
+  skill="vocabulary";var pair=plPick(PL_WORDS[level]);q="Choose the closest meaning of “"+pair[0]+"”.";ans=pair[1];pool=PL_WORDS[level].map(function(x){return x[1]});ex="“"+pair[0]+"” significa “"+pair[1]+"”."
+ }
+ var options=shuf([ans].concat(plDistractors(ans,pool)));
+ var signature=level+"|"+norm(q)+"|"+norm(ans);
+ return {id:signature,level:level,k:skill,q:q,o:options,a:ans,ex:ex,audio:audioSentence};
+}
+function plSpeak(level){
+ var p=plPick(PL_SPEAK[level]);
+ return {id:level+"|speak|"+norm(p),level:level,k:"speaking",q:"Pronunciación: escucha el modelo y repítelo en voz alta.",o:[],a:p,ex:"Se compara lo que reconoció el micrófono con la frase modelo; no es una puntuación fonética exacta.",audio:null};
+}
+function plMakeNext(){
+ var level=PL_LEVELS[Math.max(0,Math.min(5,PS.current||0))],tries=0,item;
+ var spk=PL_SPEAK_AT.indexOf(PS.i)>-1;
+ do{item=spk?plSpeak(level):plQuestion(level);tries++}while(PL_USED.indexOf(item.id)>-1&&tries<30);
+ if(PL_USED.indexOf(item.id)>-1)item.id=item.id+"|"+Date.now()+"|"+Math.random();
+ PL_USED.push(item.id);PL_USED=PL_USED.slice(-240);try{localStorage.setItem(PL_HISTORY_KEY,JSON.stringify(PL_USED))}catch(e){}
+ return item;
+}
+function plRecord(ok,ans,noAdapt){
+ var it=PS.item;
+ PS.res={ok:ok,ans:ans};PS.answers.push({level:it.level,k:it.k,ok:ok});
+ PS.correct+=ok?1:0;
+ if(noAdapt)return;
+ var stat=PS.by[it.level]||(PS.by[it.level]={ok:0,n:0});stat.n++;if(ok)stat.ok++;
+ if(ok){PS.streak++;PS.miss=0}else{PS.miss++;PS.streak=0}
+ if(PS.streak>=2&&PS.current<5){PS.current++;PS.streak=0}
+ if(PS.miss>=2&&PS.current>0){PS.current--;PS.miss=0}
+}
+function plStart(){
+ PS={started:true,i:0,n:24,current:1,by:{},correct:0,answers:[],streak:0,miss:0,res:null,finished:false,att:0,tr:null,sp:null};micst="";
+ PS.item=plMakeNext();render();window.scrollTo(0,0);
+}
+var HOMO=[["to","too","two"],["there","their","theyre"],["right","write"],["know","no"],["see","sea"],["by","buy","bye"],["hear","here"],["one","won"],["for","four"],["be","bee"],["your","youre"],["its","its"],["whole","hole"],["weather","whether"],["sun","son"],["knew","new"],["read","red"],["wear","where"],["would","wood"],["hi","high"],["eye","i"],["ate","eight"],["no","know"],["flower","flour"],["mail","male"],["meet","meat"],["pair","pear"],["plane","plain"],["week","weak"],["tail","tale"],["wait","weight"],["which","witch"],["cant","cannot"],["gonna","going"],["wanna","want"]];
+var NUMW={"0":"zero","1":"one","2":"two","3":"three","4":"four","5":"five","6":"six","7":"seven","8":"eight","9":"nine","10":"ten"};
+function lev(a,b){var p=[],i,j,c;for(j=0;j<=b.length;j++)p[j]=j;for(i=1;i<=a.length;i++){var t=[i];for(j=1;j<=b.length;j++){c=a[i-1]===b[j-1]?0:1;t[j]=Math.min(p[j]+1,t[j-1]+1,p[j-1]+c)}p=t}return p[b.length]}
+function wm(a,b){if(a===b)return true;a=NUMW[a]||a;b=NUMW[b]||b;if(a===b)return true;for(var k=0;k<HOMO.length;k++){if(HOMO[k].indexOf(a)>-1&&HOMO[k].indexOf(b)>-1)return true}var L=Math.max(a.length,b.length);if(L<=3)return false;if(Math.abs(a.length-b.length)>2)return false;return lev(a,b)<=(L<=5?1:2)}
+function okT(n){return n<=2?.5:n<=4?.5:.55}
+function near(t,said,alts){var a=norm(t);if(a.indexOf(" ")>-1)return false;var mx=Math.max(1,Math.floor(a.length*.35));return (alts&&alts.length?alts:[said]).concat([said]).some(function(x){return norm(x||"").split(" ").filter(Boolean).some(function(y){return lev(a,y)<=mx})})}
+function lcs(a,b){var m=[],i,j;for(i=0;i<=a.length;i++){m.push([]);for(j=0;j<=b.length;j++)m[i][j]=0}for(i=1;i<=a.length;i++)for(j=1;j<=b.length;j++)m[i][j]=wm(a[i-1],b[j-1])?m[i-1][j-1]+1:Math.max(m[i-1][j],m[i][j-1]);return m[a.length][b.length]}
+var HARD=["think","three","world","comfortable","vegetable","thought","ship and sheep","water","rural","clothes"];
+var PRON_LONG={
+A1:["I wake up at seven every morning","My sister has a small white dog","We eat dinner together at home","Can you help me find the bus stop","She drinks a glass of water every day","I live with my mother and my brother","The store opens at nine o'clock","Today I am going to the market with my friend"],
+A2:["Yesterday I went to the supermarket and bought some fruit for dinner","My brother is learning to play the guitar because he loves music","Could you tell me how to get to the train station from here","We are planning to visit our grandparents next weekend in the countryside","I usually walk to work, but today it was raining so I took the bus","She called me last night to ask about the homework for tomorrow","The restaurant near my house is cheap and the food is delicious","If the weather is nice tomorrow, we will have a picnic in the park"],
+B1:["I have been studying English for two years, and I feel more confident every month","If I had more free time, I would travel around the world and learn new languages","The meeting was postponed until Friday because several people were out of the office","Although it was expensive, I decided to buy the ticket because I really wanted to go","She told me that she had already finished the report before the manager arrived","Living in a big city has advantages, but it can also be stressful and noisy","I am looking forward to meeting you next week to discuss the new project","He used to play football every weekend until he injured his knee last year"],
+B2:["Despite the heavy traffic, we managed to arrive at the airport just in time for our flight","The company would have achieved better results if it had invested more in training its employees","Not only did she finish the project ahead of schedule, but she also reduced the overall costs","Many people believe that learning a language is easier when you live in a country where it is spoken","By the time the guests arrived, we had already prepared everything for the dinner party","Had I known about the problem earlier, I would have suggested a completely different solution","The new regulations are intended to protect consumers, although some businesses argue that they are too restrictive","It is essential that every member of the team understands the goals we are trying to achieve"],
+C1:["The decision to raise taxes has sparked a heated debate about whether the economy can sustain such a burden","Hardly had the conference begun when it became apparent that the organizers had underestimated the number of attendees","What distinguishes truly effective leaders is not their authority, but their ability to inspire trust and encourage collaboration","Were it not for the generous support of our donors, the research programme would have been cancelled years ago","Having reviewed the evidence carefully, the committee concluded that the original hypothesis could not be sustained","The more we learn about the human brain, the more we realize how little we truly understand about consciousness","Rather than dismissing the criticism outright, she chose to examine it thoughtfully and adapt her strategy accordingly","It goes without saying that sustainable development requires a delicate balance between economic growth and environmental protection"],
+C2:["Notwithstanding the considerable progress made over recent decades, the persistent disparities in access to education continue to undermine any claim of genuine equality","The deliberately ambiguous prose of this author invites readers to question not only the narrator's reliability but also the very nature of the truth being narrated","Few would dispute that technological innovation has transformed our lives, yet its long-term repercussions on privacy and autonomy remain largely unexamined","Whatever reservations one may harbour about the proposal, it would be remiss to overlook the pragmatic advantages it undoubtedly offers","Far from resolving the underlying tensions, the compromise merely postponed a reckoning that all parties had tacitly agreed to avoid","Seldom has a single discovery prompted such a fundamental reassessment of assumptions that scholars had long regarded as unassailable","Her eloquence, coupled with an uncanny ability to anticipate objections, rendered her arguments nearly impossible to refute","Under no circumstances should the findings be interpreted as evidence of causation, given the inherent limitations of the observational design"]
+};
+var PRON_TIPS={
+A1:[["think","La “th” va con la lengua entre los dientes, soplando suave."],["this","La “th” suave: lengua entre los dientes y la voz vibra."],["three","Empieza con “th”, no con “t”. Luego una “r” suave."],["hello","La “h” se sopla, como un suspiro. No es muda."],["water","La “t” suena casi como una “d” suave."],["world","La “o” es cerrada y “rld” se une rápido."],["house","La “h” se sopla y termina en “s”, no en “z”."],["thanks","Empieza con “th” y termina con “ks”."]],
+A2:[["comfortable","Se dice “CÓM-fter-bol”: solo 3 sílabas."],["vegetable","Se dice “VÉ-ch-ta-bol”: la “e” del medio casi no suena."],["clothes","Suena casi “clouz”: la “th” es muy suave."],["Wednesday","Se dice “UÉNZ-dei”: la “d” no suena."],["beach","La “ea” es una “i” larga: “bich”."],["ship","“i” corta, distinta de “sheep”."],["sheep","“i” larga: alarga el sonido."],["thought","“th” sorda y la “ough” suena como “o” abierta."]],
+B1:[["schedule","Se dice “SKÉ-yul” (inglés americano)."],["through","“th” + “ru”: sin pronunciar la “gh”."],["though","“th” suave + “ou”: “dóu”."],["enough","Termina en “f”: “i-NAF”."],["particularly","Acento en la 2ª sílaba: “par-TI-kiu-lar-li”."],["thoroughly","“ZÁ-ro-li”: la “gh” no suena."],["develop","Acento en la 2ª sílaba: “di-VÉ-lop”."],["rural","Dos “r” difíciles: “RUR-al”."]],
+B2:[["anonymous","Acento en la 2ª sílaba: “a-NÓ-ni-mos”."],["pronunciation","Es “pro-NAN-si-éi-shon”."],["entrepreneur","Se dice “on-tre-pre-NIUR”."],["sufficient","Acento en la 2ª sílaba: “sa-FI-shent”."],["comparable","Acento en la 1ª sílaba: “KÓM-pa-ra-bol”."],["hierarchy","“JÁI-rar-ki”: la “ch” suena como “k”."],["necessarily","Acento en la 1ª sílaba: “ne-se-SÉ-ri-li”."],["determine","Acento en la 2ª sílaba: “di-TÉR-min”."]],
+C1:[["phenomenon","Acento en la 2ª sílaba: “fe-NÓ-me-non”."],["rhythm","La “th” es suave: “RÍ-dhem”."],["miscellaneous","Se dice “mi-se-LEI-ni-as”."],["conscientious","Se dice “kon-shi-EN-shes”."],["authenticity","Acento en la 3ª sílaba: “o-zen-TI-si-ti”."],["unequivocally","Se dice “an-i-KUÍ-vo-ka-li”."],["idiosyncrasy","Se dice “id-io-SIN-kra-si”."],["onomatopoeia","Se dice “o-no-ma-to-PI-a”."]],
+C2:[["quintessential","Se dice “kuin-te-SÉN-shal”."],["serendipity","Se dice “se-ren-DI-pi-ti”."],["perspicacious","Se dice “per-spi-KÉI-shes”."],["idiosyncratic","Se dice “id-io-sin-KRÁ-tik”."],["ubiquitous","Se dice “iu-BÍ-kui-tes”."],["epitome","Se dice “i-PÍ-to-mi”, no “épi-tom”."],["synecdoche","Se dice “si-NÉK-do-ki”."],["Worcestershire","Se dice “UÚS-ter-sher”."]]
+};
+function pronOk(p){return p.h/p.n>=(p.n===1?1:.7)}
+function pronQueue(){
+  var last={},now=Date.now(),tipOf={};
+  S.pron.forEach(function(p){last[p.t]=p});
+  Object.keys(PRON_TIPS).forEach(function(l){PRON_TIPS[l].forEach(function(x){tipOf[x[0]]=x[1]})});
+  var failed=Object.keys(last).filter(function(t){return !pronOk(last[t])}).sort(function(a,b){return last[b].at-last[a].at});
+  var cand=(PRON_TIPS[S.level]||[]).map(function(x){return x[0]}).concat(HARD);
+  lessons(S.level).forEach(function(l){l.w.forEach(function(w){cand.push(w[0])});l.s.forEach(function(x){cand.push(x[0])})});
+  cand=cand.concat(PRON_LONG[S.level]||[]);
+  var seen={},fresh=cand.filter(function(t){if(seen[t])return false;seen[t]=1;return !last[t]});
+  var old=Object.keys(last).filter(function(t){return pronOk(last[t])&&now-last[t].at>6048e5});
+  var q=failed.concat(fresh,old),sk=PS.psk||[];
+  q=q.filter(function(t){return sk.indexOf(t)<0}).concat(q.filter(function(t){return sk.indexOf(t)>-1}));
+  return {q:q,last:last,tip:tipOf,failed:failed,fresh:fresh.length,old:old.length,done:Object.keys(last).filter(function(t){return pronOk(last[t])}).length};
+}
+var EXTRA={"a1-1": [["Good morning my friend", "Buenos días mi amigo"], ["See you tomorrow", "Hasta mañana"]], "a1-2": [["My brother has a small house", "Mi hermano tiene una casa pequeña"], ["The book is on the table", "El libro está sobre la mesa"]], "a1-3": [["She studies English at night", "Ella estudia inglés por la noche", ["At night she studies English"]], ["They work in an office", "Ellos trabajan en una oficina"]], "a1-4": [["I drink milk every morning", "Bebo leche cada mañana", ["Every morning I drink milk"]], ["She eats an apple", "Ella come una manzana"]], "a1-5": [["It is half past two", "Son las dos y media"], ["My class starts at eight", "Mi clase empieza a las ocho"]], "a1-6": [["He wears a blue shirt", "Él lleva una camisa azul"], ["I like your red shoes", "Me gustan tus zapatos rojos"]], "a1-7": [["The school is near the park", "La escuela está cerca del parque"], ["Where is the bank", "Dónde está el banco"]], "a2-1": [["I woke up late yesterday", "Ayer me desperté tarde", ["Yesterday I woke up late"]], ["They watched a film last night", "Ellos vieron una película anoche", ["Last night they watched a film"]]], "a2-2": [["We are going to study tonight", "Vamos a estudiar esta noche", ["Tonight we are going to study"]], ["I think it will be sunny", "Creo que estará soleado"]], "a2-3": [["How much is this shirt", "Cuánto cuesta esta camisa"], ["I would like to pay by card", "Quisiera pagar con tarjeta"]], "a2-4": [["This phone is cheaper than that one", "Este teléfono es más barato que ese"], ["She is taller than her brother", "Ella es más alta que su hermano"]], "a2-5": [["I have a pain in my back", "Tengo un dolor en la espalda"], ["You should rest today", "Deberías descansar hoy", ["Today you should rest"]]], "a2-6": [["My uncle is a doctor", "Mi tío es médico"], ["She works as a teacher in a school", "Ella trabaja como profesora en una escuela"]], "a2-7": [["My neighbor has a big garden", "Mi vecino tiene un jardín grande"], ["The kitchen is next to the living room", "La cocina está al lado de la sala"]], "b1-1": [["I have already finished my homework", "Ya terminé mi tarea"], ["I think remote work is useful", "Creo que el trabajo remoto es útil"]], "b1-2": [["I am preparing for an important exam", "Me estoy preparando para un examen importante"], ["She has been studying law for two years", "Ella lleva dos años estudiando derecho"]], "b1-3": [["Our flight was cancelled", "Nuestro vuelo fue cancelado"], ["I have lost my passport", "He perdido mi pasaporte"]], "b1-4": [["I try to sleep eight hours a night", "Intento dormir ocho horas por noche"], ["Exercise helps me relax", "El ejercicio me ayuda a relajarme"]], "b1-5": [["I am thinking of changing jobs", "Estoy pensando en cambiar de trabajo"], ["We decided to move next year", "Decidimos mudarnos el próximo año"]], "b1-6": [["The news was shocking", "La noticia fue impactante"], ["I read the headlines every morning", "Leo los titulares cada mañana", ["Every morning I read the headlines"]]], "b1-7": [["If it rains we will stay home", "Si llueve nos quedaremos en casa"], ["You had better ask for help", "Más te vale pedir ayuda"]]};
+/* Contenido adicional */
+var MORE={"A1": [{"id": "a1-8", "t": "Animales y naturaleza", "o": "Hablar de animales y del clima", "w": [["dog", "perro"], ["cat", "gato"], ["bird", "pájaro"], ["tree", "árbol"], ["sun", "sol"]], "s": [["The dog is under the table", "El perro está debajo de la mesa"], ["I have a white cat", "Tengo un gato blanco"], ["The bird is in the tree", "El pájaro está en el árbol"], ["It is sunny today", "Hoy hace sol"], ["My dog likes the park", "A mi perro le gusta el parque"]]}, {"id": "a1-9", "t": "Días y meses", "o": "Hablar de días, semanas y meses", "w": [["Monday", "lunes"], ["week", "semana"], ["month", "mes"], ["today", "hoy"], ["tomorrow", "mañana"]], "s": [["Today is Monday", "Hoy es lunes"], ["I work from Monday to Friday", "Trabajo de lunes a viernes"], ["My birthday is in May", "Mi cumpleaños es en mayo"], ["See you next week", "Nos vemos la próxima semana"], ["There are twelve months in a year", "Hay doce meses en un año"]]}, {"id": "a1-10", "t": "En el restaurante", "o": "Pedir comida y pagar", "w": [["menu", "menú"], ["bill", "cuenta"], ["hungry", "hambriento"], ["delicious", "delicioso"], ["waiter", "camarero"]], "s": [["Can I see the menu please", "Puedo ver el menú por favor"], ["I am very hungry", "Tengo mucha hambre"], ["The soup is delicious", "La sopa está deliciosa"], ["The waiter brings the water", "El camarero trae el agua"], ["The bill please", "La cuenta por favor"]]}], "A2": [{"id": "a2-8", "t": "Viajes y transporte", "o": "Hablar de viajes y aeropuertos", "w": [["ticket", "billete"], ["airport", "aeropuerto"], ["luggage", "equipaje"], ["passport", "pasaporte"], ["delayed", "retrasado"]], "s": [["I bought a ticket to London", "Compré un billete a Londres"], ["The flight was delayed for two hours", "El vuelo se retrasó dos horas"], ["Do not forget your passport", "No olvides tu pasaporte"], ["My luggage is very heavy", "Mi equipaje es muy pesado"], ["We arrived at the airport early", "Llegamos temprano al aeropuerto"]]}, {"id": "a2-9", "t": "Clima y estaciones", "o": "Describir el clima y las estaciones", "w": [["weather", "clima"], ["rain", "lluvia"], ["cloudy", "nublado"], ["winter", "invierno"], ["temperature", "temperatura"]], "s": [["The weather is cold in winter", "El clima es frío en invierno"], ["It was cloudy this morning", "Estuvo nublado esta mañana"], ["I hope it does not rain tomorrow", "Espero que no llueva mañana"], ["The temperature is twenty degrees", "La temperatura es de veinte grados"], ["We stayed at home because of the rain", "Nos quedamos en casa por la lluvia"]]}, {"id": "a2-10", "t": "Tecnología diaria", "o": "Hablar del teléfono y la computadora", "w": [["computer", "computadora"], ["password", "contraseña"], ["message", "mensaje"], ["screen", "pantalla"], ["battery", "batería"]], "s": [["I sent you a message yesterday", "Te envié un mensaje ayer"], ["My phone battery is low", "A mi teléfono le queda poca batería"], ["I forgot my password again", "Olvidé mi contraseña otra vez"], ["The screen of my computer is broken", "La pantalla de mi computadora está rota"], ["You should turn off your phone in the cinema", "Deberías apagar tu teléfono en el cine"]]}], "B1": [{"id": "b1-8", "t": "Dinero y finanzas", "o": "Hablar de presupuesto, ahorros y deudas", "w": [["budget", "presupuesto"], ["savings", "ahorros"], ["afford", "permitirse"], ["debt", "deuda"], ["salary", "salario"]], "s": [["I am trying to stick to my budget", "Intento ceñirme a mi presupuesto"], ["I cannot afford a new car right now", "No puedo permitirme un coche nuevo ahora"], ["She has been saving money for a year", "Ella lleva un año ahorrando dinero"], ["He paid off all his debt last month", "Él terminó de pagar toda su deuda el mes pasado"], ["My salary is not enough to live in this city", "Mi salario no es suficiente para vivir en esta ciudad"]]}, {"id": "b1-9", "t": "Entrevistas de trabajo", "o": "Prepararte para buscar empleo", "w": [["interview", "entrevista"], ["experience", "experiencia"], ["skill", "habilidad"], ["apply", "solicitar"], ["candidate", "candidato"]], "s": [["I have an interview on Monday morning", "Tengo una entrevista el lunes por la mañana"], ["She applied for three jobs last week", "Ella solicitó tres trabajos la semana pasada"], ["I have a lot of experience in marketing", "Tengo mucha experiencia en marketing"], ["Communication is an important skill", "La comunicación es una habilidad importante"], ["They chose the best candidate for the position", "Eligieron al mejor candidato para el puesto"]]}, {"id": "b1-10", "t": "Emociones y relaciones", "o": "Expresar sentimientos y resolver desacuerdos", "w": [["upset", "molesto"], ["proud", "orgulloso"], ["worried", "preocupado"], ["trust", "confianza"], ["apologize", "disculparse"]], "s": [["I am proud of what you achieved", "Estoy orgulloso de lo que lograste"], ["She was upset because he forgot her birthday", "Ella estaba molesta porque él olvidó su cumpleaños"], ["I am worried about the exam", "Estoy preocupado por el examen"], ["Trust takes time to build", "La confianza lleva tiempo construirla"], ["He apologized for being late", "Él se disculpó por llegar tarde"]]}], "B2": [{"id": "b2-8", "t": "Salud y bienestar", "o": "Hablar de prevención, tratamiento y recuperación", "w": [["prevention", "prevención"], ["treatment", "tratamiento"], ["recovery", "recuperación"], ["stress", "estrés"], ["diagnosis", "diagnóstico"]], "s": [["Prevention is often more effective than treatment", "La prevención suele ser más eficaz que el tratamiento"], ["She is making a full recovery after the surgery", "Ella se está recuperando por completo tras la cirugía"], ["Chronic stress can seriously affect your health", "El estrés crónico puede afectar seriamente tu salud"], ["The doctor will confirm the diagnosis next week", "El médico confirmará el diagnóstico la próxima semana"], ["Had he followed the treatment, he would have recovered sooner", "Si hubiera seguido el tratamiento, se habría recuperado antes"]]}, {"id": "b2-9", "t": "Medios y desinformación", "o": "Evaluar fuentes y noticias", "w": [["headline", "titular"], ["misleading", "engañoso"], ["source", "fuente"], ["reliable", "fiable"], ["bias", "sesgo"]], "s": [["Always check whether the source is reliable", "Comprueba siempre si la fuente es fiable"], ["The headline was misleading and caused confusion", "El titular era engañoso y causó confusión"], ["Every journalist has some degree of bias", "Todo periodista tiene cierto grado de sesgo"], ["Fake news spreads faster than the truth", "Las noticias falsas se difunden más rápido que la verdad"], ["I would not have shared it if I had known it was false", "No lo habría compartido si hubiera sabido que era falso"]]}, {"id": "b2-10", "t": "Carrera y liderazgo", "o": "Hablar de plazos, ascensos y gestión", "w": [["deadline", "plazo"], ["workload", "carga de trabajo"], ["delegate", "delegar"], ["achieve", "lograr"], ["promotion", "ascenso"]], "s": [["We must meet the deadline no matter what", "Debemos cumplir el plazo pase lo que pase"], ["A good manager knows when to delegate", "Un buen jefe sabe cuándo delegar"], ["Her heavy workload is affecting her health", "Su gran carga de trabajo está afectando su salud"], ["He was offered a promotion after only a year", "Le ofrecieron un ascenso después de solo un año"], ["It took years of effort to achieve this goal", "Se necesitaron años de esfuerzo para lograr esta meta"]]}], "C1": [{"id": "c1-8", "t": "Debate y persuasión", "o": "Defender, conceder y refutar ideas", "w": [["claim", "afirmación"], ["rebut", "refutar"], ["undermine", "socavar"], ["convincing", "convincente"], ["concede", "conceder"]], "s": [["Her argument is convincing, but it overlooks key evidence", "Su argumento es convincente, pero pasa por alto pruebas clave"], ["He conceded that the plan had serious flaws", "Él admitió que el plan tenía fallos graves"], ["The critics rebutted every claim made in the report", "Los críticos refutaron cada afirmación del informe"], ["Such decisions undermine public confidence in the institution", "Tales decisiones socavan la confianza pública en la institución"], ["Rarely have I seen such a persuasive presentation", "Rara vez he visto una presentación tan persuasiva"]]}, {"id": "c1-9", "t": "Cultura y sociedad", "o": "Discutir diversidad, patrimonio y desigualdad", "w": [["heritage", "patrimonio"], ["diversity", "diversidad"], ["inequality", "desigualdad"], ["integrate", "integrarse"], ["preserve", "preservar"]], "s": [["Preserving cultural heritage requires long-term investment", "Preservar el patrimonio cultural requiere inversión a largo plazo"], ["Growing inequality threatens social cohesion", "La creciente desigualdad amenaza la cohesión social"], ["Diversity enriches a workplace when it is genuinely valued", "La diversidad enriquece un lugar de trabajo cuando se valora de verdad"], ["Newcomers often struggle to integrate into unfamiliar communities", "Los recién llegados suelen tener dificultades para integrarse en comunidades desconocidas"], ["Not until the reform did conditions begin to improve", "No fue hasta la reforma cuando las condiciones empezaron a mejorar"]]}, {"id": "c1-10", "t": "Innovación y tecnología", "o": "Hablar de avances, implementación y datos", "w": [["breakthrough", "avance"], ["implement", "implementar"], ["outdated", "obsoleto"], ["safeguard", "proteger"], ["feasible", "viable"]], "s": [["The breakthrough could transform how we treat the disease", "El avance podría transformar cómo tratamos la enfermedad"], ["Implementing the new system took longer than anticipated", "Implementar el nuevo sistema llevó más tiempo del previsto"], ["Outdated infrastructure is holding back economic growth", "La infraestructura obsoleta frena el crecimiento económico"], ["We need stronger measures to safeguard personal data", "Necesitamos medidas más firmes para proteger los datos personales"], ["It remains to be seen whether the proposal is feasible", "Queda por ver si la propuesta es viable"]]}], "C2": [{"id": "c2-8", "t": "Matiz y connotación", "o": "Usar el lenguaje con precisión y sutileza", "w": [["connotation", "connotación"], ["euphemism", "eufemismo"], ["nuance", "matiz"], ["imply", "insinuar"], ["understatement", "atenuación"]], "s": [["The word carries negative connotations in this context", "La palabra tiene connotaciones negativas en este contexto"], ["Calling it a setback is a euphemism for outright failure", "Llamarlo contratiempo es un eufemismo para un fracaso rotundo"], ["She chose her words with remarkable nuance", "Eligió sus palabras con un matiz notable"], ["I did not mean to imply that you were at fault", "No pretendía insinuar que fueras el culpable"], ["To call the situation difficult would be an understatement", "Decir que la situación es difícil sería quedarse corto"]]}, {"id": "c2-9", "t": "Historia y memoria", "o": "Analizar el pasado con perspectiva crítica", "w": [["legacy", "legado"], ["hindsight", "retrospectiva"], ["upheaval", "agitación"], ["chronicle", "crónica"], ["scrutiny", "escrutinio"]], "s": [["With hindsight the warning signs were unmistakable", "En retrospectiva las señales de alerta eran inconfundibles"], ["The upheaval left a lasting legacy on the region", "La agitación dejó un legado duradero en la región"], ["Historians continue to scrutinize the official chronicle of events", "Los historiadores siguen examinando la crónica oficial de los hechos"], ["Few leaders have withstood such intense public scrutiny", "Pocos líderes han resistido un escrutinio público tan intenso"], ["Memory is selective, and so is the history built upon it", "La memoria es selectiva, y también lo es la historia construida sobre ella"]]}, {"id": "c2-10", "t": "Ciencia e incertidumbre", "o": "Hablar de hipótesis, riesgos y evidencia", "w": [["uncertainty", "incertidumbre"], ["hypothesis", "hipótesis"], ["correlation", "correlación"], ["mitigate", "mitigar"], ["unprecedented", "sin precedentes"]], "s": [["The study offers an unprecedented view of the ocean floor", "El estudio ofrece una visión sin precedentes del fondo oceánico"], ["Correlation does not necessarily imply causation", "La correlación no implica necesariamente causalidad"], ["Despite the uncertainty, policymakers must act to mitigate the risks", "A pesar de la incertidumbre, los responsables políticos deben actuar para mitigar los riesgos"], ["The hypothesis was rejected once the data were reanalysed", "La hipótesis fue rechazada cuando se reanalizaron los datos"], ["Were the findings to be replicated, the field would be transformed", "Si los hallazgos se replicaran, el campo se transformaría"]]}]};
+Object.keys(MORE).forEach(function(l){C[l]=(C[l]||[]).concat(MORE[l])});
+Object.assign(EXTRA,{"b2-1": [["The accident was caused by a lack of maintenance", "El accidente fue causado por la falta de mantenimiento"], ["As a result of the strike, many flights were cancelled", "A consecuencia de la huelga, muchos vuelos fueron cancelados"]], "b2-2": [["On the one hand it is cheaper, but on the other it is less durable", "Por un lado es más barato, pero por otro es menos duradero"], ["This option is far more efficient than the previous one", "Esta opción es mucho más eficiente que la anterior"]], "b2-3": [["Social media has changed the way we communicate", "Las redes sociales han cambiado la forma en que nos comunicamos"], ["Many jobs are likely to be replaced by automation", "Es probable que muchos trabajos sean reemplazados por la automatización"]], "b2-4": [["Governments should invest more in renewable energy", "Los gobiernos deberían invertir más en energías renovables"], ["Plastic pollution is seriously damaging marine life", "La contaminación por plástico está dañando gravemente la vida marina"]], "b2-5": [["The company expects its profits to rise next year", "La empresa espera que sus beneficios suban el próximo año"], ["Small businesses have struggled since the economic crisis", "Las pequeñas empresas han tenido dificultades desde la crisis económica"]], "b2-6": [["Students learn best when they are actively involved", "Los estudiantes aprenden mejor cuando participan activamente"], ["She is considering studying abroad to improve her prospects", "Ella está pensando en estudiar en el extranjero para mejorar sus perspectivas"]], "b2-7": [["They managed to resolve their differences through dialogue", "Lograron resolver sus diferencias mediante el diálogo"], ["It is important to listen before reacting to criticism", "Es importante escuchar antes de reaccionar a las críticas"]], "c1-1": [["It is worth noting that the results vary considerably", "Cabe señalar que los resultados varían considerablemente"], ["While I agree in principle, I have reservations about the timing", "Aunque estoy de acuerdo en principio, tengo reservas sobre el momento"]], "c1-2": [["We need to prioritize long-term goals over short-term gains", "Debemos priorizar los objetivos a largo plazo sobre las ganancias a corto plazo"], ["The strategy hinges on securing additional funding", "La estrategia depende de conseguir financiación adicional"]], "c1-3": [["The article offers a compelling but one-sided analysis", "El artículo ofrece un análisis convincente pero parcial"], ["I tend to be sceptical of claims that sound too good to be true", "Tiendo a ser escéptico ante afirmaciones que suenan demasiado buenas para ser verdad"]], "c1-4": [["The findings were consistent across several independent studies", "Los hallazgos fueron coherentes en varios estudios independientes"], ["Further research is needed before any conclusions can be drawn", "Se necesita más investigación antes de poder sacar conclusiones"]], "c1-5": [["The government is under pressure to address the housing crisis", "El gobierno está bajo presión para abordar la crisis de la vivienda"], ["Public trust in institutions has declined steadily over the past decade", "La confianza pública en las instituciones ha disminuido de forma constante en la última década"]], "c1-6": [["We are prepared to compromise, provided that our core demands are met", "Estamos dispuestos a transigir, siempre que se cumplan nuestras demandas esenciales"], ["Let us move on to the next item on the agenda", "Pasemos al siguiente punto del orden del día"]], "c1-7": [["There is little doubt that the trend will continue", "Hay pocas dudas de que la tendencia continuará"], ["It might well be that we have underestimated the risks", "Bien podría ser que hayamos subestimado los riesgos"]], "c2-1": [["I would be most grateful if you could confirm receipt of this document", "Le estaría muy agradecido si pudiera confirmar la recepción de este documento"], ["Pursuant to the agreement, both parties shall bear their own costs", "De conformidad con el acuerdo, ambas partes asumirán sus propios costes"]], "c2-2": [["The argument collapses once its underlying assumptions are scrutinised", "El argumento se desmorona cuando se examinan sus supuestos subyacentes"], ["One could just as plausibly contend the opposite", "Con la misma verosimilitud se podría sostener lo contrario"]], "c2-3": [["Her speech was striking for its restraint rather than its volume", "Su discurso fue notable por su sobriedad más que por su volumen"], ["The metaphor lends the passage an unsettling resonance", "La metáfora da al pasaje una resonancia inquietante"]], "c2-4": [["The novel resists easy categorisation", "La novela se resiste a una categorización fácil"], ["Critics have long debated the ambiguity of its closing chapter", "Los críticos llevan tiempo debatiendo la ambigüedad de su último capítulo"]], "c2-5": [["Moral obligations do not necessarily dissolve with changing circumstances", "Las obligaciones morales no desaparecen necesariamente al cambiar las circunstancias"], ["The dilemma lies in reconciling individual liberty with collective welfare", "El dilema reside en conciliar la libertad individual con el bienestar colectivo"]], "c2-6": [["Global supply chains proved remarkably vulnerable to disruption", "Las cadenas de suministro globales resultaron notablemente vulnerables a las perturbaciones"], ["Emerging economies bear a disproportionate share of the risk", "Las economías emergentes soportan una parte desproporcionada del riesgo"]], "c2-7": [["Her remark was dripping with irony", "Su comentario rebosaba ironía"], ["What he left unsaid spoke louder than anything he said", "Lo que dejó sin decir habló más fuerte que todo lo que dijo"]]});
+var TIPS2={"A1": [["bird", "La “ir” suena como “er” con la lengua curvada: “berd”."], ["girl", "Igual que “bird”: “guerl”, sin una “i” clara."], ["very", "La “v” se hace con los dientes sobre el labio, no como “b”."], ["right", "La “r” inglesa no vibra: la lengua no toca el paladar."]], "A2": [["library", "Tres sílabas: “LAI-bre-ri”."], ["usually", "Se dice “IÚ-yu-a-li”."], ["chocolate", "Casi dos sílabas: “CHÓK-let”."], ["month", "Termina en “nth”: lengua entre los dientes al final."]], "B1": [["analysis", "Acento en la 2ª sílaba: “a-NÁ-le-sis”."], ["recipe", "Se dice “RÉ-se-pi”."], ["colonel", "Se pronuncia “KER-nel”."], ["queue", "Solo suena “kiú”."]], "B2": [["negotiate", "“ne-GÓU-shi-eit”: la “ti” suena “sh”."], ["subtle", "La “b” no suena: “SÁ-tl”."], ["vehicle", "La “h” no suena: “VÍ-i-kl”."], ["literature", "Se dice “LÍ-tra-cher”."]], "C1": [["colleague", "Acento en la 1ª sílaba: “KÓ-lig”."], ["bureaucracy", "Se dice “biu-RÓ-kra-si”."], ["hyperbole", "Cuatro sílabas: “jai-PÉR-bo-li”."], ["meticulous", "Se dice “me-TÍ-kiu-les”."]], "C2": [["liaison", "Se dice “li-EI-zon”."], ["segue", "Se dice “SÉG-uei”."], ["chauffeur", "Se dice “SHÓU-fer”."], ["subpoena", "Se dice “sa-PI-na”."]]},LONG2={"A1": ["My brother plays football on Saturdays", "I would like a cup of tea please", "The children are playing in the garden"], "A2": ["We are going to the beach if the weather is good", "She works in a hospital and she loves her job", "Could you please speak a little more slowly"], "B1": ["I have lived in this city since I was a child and I know it very well", "If you want to improve your English, you should practice every day", "They have been waiting for the bus for almost an hour"], "B2": ["Had it not been for your help, we would never have finished on time", "Although the results were disappointing, they provided valuable insights for future research", "The government is expected to announce new measures to reduce unemployment"], "C1": ["Given the circumstances, the board felt compelled to reconsider its original proposal", "It is precisely because the evidence is inconclusive that further investigation is warranted", "Rarely does a debut novel attract such widespread critical acclaim"], "C2": ["Insofar as the data permit, one may tentatively conclude that the intervention was effective", "The very notion of objectivity has been challenged by scholars across the humanities", "Her prose, at once spare and lyrical, belies the complexity of the ideas it conveys"]};
+Object.keys(TIPS2).forEach(function(l){PRON_TIPS[l]=(PRON_TIPS[l]||[]).concat(TIPS2[l]);PRON_LONG[l]=(PRON_LONG[l]||[]).concat(LONG2[l])});
+Object.keys(EXTRA).forEach(function(id){LV.forEach(function(l){lessons(l).forEach(function(x){if(x.id===id)x.s=x.s.concat(EXTRA[id])})})});
+var BFK=-1;
+function backfill(){var k=Object.keys(S.done).length;if(BFK===k)return;BFK=k;LV.forEach(function(l){lessons(l).forEach(function(x){if(S.done[x.id]!=null)x.s.forEach(function(p){addSent(p[0],p[1],p[2])})})})}
+var K="englishai.v1";
+var S={name:"",level:null,goal:10,theme:"auto",sessions:[],done:{},vocab:[],errors:{},pron:[],chat:[],xp:0,mode:"free",voice:true,dp:null,fresh:[],ms:[],gd:"",rk:""};
+var S0=JSON.stringify(S);
+try{Object.assign(S,JSON.parse(localStorage.getItem(K)||"{}"))}catch(e){}
+function saveLocal(){try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}}
+
+/* XP, rangos, racha y plan diario */
+var RANKS=[[0,"Principiante"],[125,"Aprendiz"],[375,"Explorador"],[750,"Practicante"],[1250,"Conversador"],[2000,"Avanzado"],[3000,"Experto"],[4500,"Maestro"]];
+var MS={3:18,7:42,14:90,30:180,60:360,100:600};
+var RK_IC=["🌱","📘","🧭","🎯","💬","🚀","🏅","👑"],RK_C=["#16a34a","#2563eb","#0d9488","#f97316","#7c3aed","#e11d48","#d97706","#ca8a04"];
+function rank(xp){var i=0;RANKS.forEach(function(r,k){if(xp>=r[0])i=k});var n=RANKS[i+1];return {i:i,ic:RK_IC[i],c:RK_C[i],name:RANKS[i][1],from:RANKS[i][0],next:n?n[1]:null,to:n?n[0]:null}}
+function dp(){var k=dk(new Date());if(!S.dp||S.dp.d!==k)S.dp={d:k,l:0,r:0,p:0,b:0};return S.dp}
+function pushPron(o){S.pron.push(o);dp().p++}
+function planInfo(){var d=dp(),rt=Math.min(5,due().length+d.r);return {d:d,rt:rt,lOk:d.l>=1,rOk:d.r>=rt,pOk:d.p>=3}}
+function awards(){try{
+  S.fresh=S.fresh||[];S.ms=S.ms||[];var st=stats(),pi=planInfo(),d=pi.d;
+  if(st.today>=S.goal&&S.gd!==d.d){S.gd=d.d;S.xp+=12;S.fresh.push("⏱ ¡Meta diaria cumplida! +12 XP")}
+  if(!d.b&&pi.lOk&&pi.rOk&&pi.pOk){d.b=1;S.xp+=18;S.fresh.push("🎯 ¡Plan del día completado! +18 XP")}
+  Object.keys(MS).forEach(function(m){if(st.st>=+m&&S.ms.indexOf(+m)<0){S.ms.push(+m);S.xp+=MS[m];S.fresh.push("🔥 ¡Racha de "+m+" días! +"+MS[m]+" XP")}});
+  var r=rank(S.xp);if(S.rk&&S.rk!==r.name)S.fresh.push("⭐ ¡Nuevo rango: "+r.name+"!");S.rk=r.name;
+}catch(e){}}
+function save(){awards();S.sessions=S.sessions.slice(-500);S.ut=Date.now();saveLocal();cloudQueue()}
+function $(s){return document.querySelector(s)}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function norm(s){return String(s).toLowerCase().replace(/[^a-z0-9áéíóúñ ]/g,"").replace(/\s+/g," ").trim()}
+function nq(s){var n=" "+norm(s)+" ";n=n.split(" i am ").join(" im ");n=n.split(" he is ").join(" hes ");n=n.split(" she is ").join(" shes ");n=n.split(" it is ").join(" its ");n=n.split(" we are ").join(" were ");n=n.split(" they are ").join(" theyre ");n=n.split(" you are ").join(" youre ");n=n.split(" do not ").join(" dont ");n=n.split(" does not ").join(" doesnt ");n=n.split(" did not ").join(" didnt ");n=n.split(" is not ").join(" isnt ");n=n.split(" are not ").join(" arent ");n=n.split(" will not ").join(" wont ");n=n.split(" cannot ").join(" cant ");n=n.split(" i will ").join(" ill ");n=n.split(" i have ").join(" ive ");return n.trim()}
+function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function dk(d){var m=d.getMonth()+1,x=d.getDate();return d.getFullYear()+"-"+(m<10?"0":"")+m+"-"+(x<10?"0":"")+x}
+function dAgo(d,n){var x=new Date(d);x.setDate(x.getDate()-n);return x}
+var view="",R=null,P=null,PS={},draft="",busy=false,micst="",MIC={f:null,s:null},DIC=null;
+document.documentElement.dataset.theme=S.theme==="auto"?"":S.theme;
+try{if(window.claude){claude.use("dictation").then(function(d){DIC=d;if(d){d.onFinal(function(o){MIC.f&&MIC.f(o.text)});d.onState(function(o){MIC.s&&MIC.s(o.state)})}})}}catch(e){}
+var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+var VOICE=null;
+function pickVoice(){try{var v=speechSynthesis.getVoices().filter(function(x){return /^en[-_]/i.test(x.lang)});VOICE=v.filter(function(x){return /en[-_]US/i.test(x.lang)&&/(Google|Samantha|Natural|Enhanced|Premium)/i.test(x.name)})[0]||v.filter(function(x){return /en[-_]US/i.test(x.lang)})[0]||v[0]||null}catch(e){}}
+try{pickVoice();speechSynthesis.addEventListener("voiceschanged",pickVoice)}catch(e){}
+function say(t,r){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(String(t).replace(/_{2,}/g,"blank"));u.lang="en-US";if(VOICE)u.voice=VOICE;u.rate=r||1;speechSynthesis.speak(u)}catch(e){}}
+function spkBig(t){var e=esc(t);return '<div class="spk"><button class="big" data-a="say" data-v="'+e+'" aria-label="Escuchar">🔊</button><button class="tur" data-a="slow" data-v="'+e+'" aria-label="Escuchar más lento">🐢</button></div>'}
+function fbPanel(ok,title,ans,extra,btn){var e=esc(ans);return '<div class="fb'+(ok?'':' bad')+'" role="alert"><b class="ft">'+title+'</b>'+(ans?'<div class="fa"><span>'+e+'</span><button class="rb" data-a="say" data-v="'+e+'" aria-label="Escuchar">🔊</button><button class="rb" data-a="slow" data-v="'+e+'" aria-label="Escuchar más lento">🐢</button></div>':'')+(extra||'')+btn+'</div>'}
+function pb(t,sz){var e=esc(t),c=sz?"":" sm";return '<span class="pb"><button class="pbb'+c+'" data-a="say" data-v="'+e+'" aria-label="Escuchar: '+e+'">🔊</button><button class="pbb'+c+'" data-a="slow" data-v="'+e+'" aria-label="Escuchar lento: '+e+'">🐢</button></span>'}
+function canSay(){return "speechSynthesis" in window}
+function permStatus(h){var e=$("#mst")||$("[role=status]");if(e)e.innerHTML=h}
+var LASTL=null;
+var LTOK=0,LACT=null;
+function bestAlt(t,said,alts){var tw=norm(t).split(" "),best=said,bh=-1;(alts&&alts.length?alts:[said]).forEach(function(x){var h=lcs(tw,norm(x).split(" "));if(h>bh){bh=h;best=x}});return best}
+function listen(onText,onSt){
+  MIC.f=onText;MIC.s=onSt;LASTL=[onText,onSt];
+  try{speechSynthesis.cancel()}catch(e){}
+  if(!window.isSecureContext){onSt("error:insecure");return}
+  if(DIC){DIC.start().catch(function(e){onSt("error:"+(e&&e.code||"mic"))});return}
+  if(SR){
+    var id=++LTOK,got=false,interim="",ialts=[],err="",tries=0;
+    try{if(LACT)LACT.abort()}catch(e){}
+    var go1=function(){
+      var r=new SR();LACT=r;r.lang="en-US";r.interimResults=true;r.maxAlternatives=5;r.continuous=false;
+      r.onstart=function(){if(id===LTOK)onSt("listening")};
+      r.onresult=function(e){if(id!==LTOK)return;
+        for(var i=e.resultIndex;i<e.results.length;i++){var res=e.results[i],alts=[];for(var k=0;k<res.length;k++)alts.push(res[k].transcript);
+          if(res.isFinal){if(!got){got=true;onText(alts[0],alts)}}else{interim=alts[0];ialts=alts;onSt("hearing:"+interim)}}};
+      r.onerror=function(e){err=e.error||""};
+      r.onend=function(){if(id!==LTOK)return;
+        if(got){onSt("idle");return}
+        if(interim){got=true;onText(interim,ialts);onSt("idle");return}
+        if(err==="aborted"){onSt("idle");return}
+        if((err===""||err==="no-speech")&&tries<1){tries++;err="";try{go1();return}catch(e){}}
+        onSt(err&&err!=="no-speech"?"error:"+err:"error:nospeech")};
+      try{r.start()}catch(e){onSt("error:start")}
+    };
+    go1();return}
+  onSt("error:unsupported");
+}
+function micMsg(s){if(s==="listening")return "🎤 Escuchando… habla ahora, cerca del micrófono.";if(s&&s.indexOf("hearing:")===0)return "Te escucho: “"+esc(s.slice(8))+"”…";if(s==="error:nospeech")return "No te escuché. Acerca el celular, habla justo después de pulsar y busca un lugar con menos ruido. Toca para intentarlo otra vez.";if(s==="error:network")return "El reconocimiento de voz necesita internet. Revisa tu conexión e inténtalo otra vez.";if(s==="error:audio-capture")return "No se detecta ningún micrófono. Revisa que no lo esté usando otra app.";if(s==="idle"||!s)return "";if(s.indexOf("insecure")>-1)return "El micrófono no funciona al abrir la página como archivo del celular. Súbela a un hosting gratis con https (Netlify Drop o GitHub Pages) y ábrela desde ese enlace.";if(s.indexOf("unsupported")>-1)return "Tu navegador no permite reconocimiento de voz. Usa Chrome o Safari actualizado, o escribe.";if(s.indexOf("not-allowed")>-1||s.indexOf("not_granted")>-1)return "Necesito permiso para usar el micrófono. <button class=\"p\" data-a=\"micperm\" style=\"min-height:36px;margin-left:6px\">Activar micrófono</button>";return "No se pudo usar el micrófono ("+esc(s.replace("error:",""))+")."}
+function allWords(){var o=[];LV.forEach(function(l){(C[l]||[]).forEach(function(x){o=o.concat(x.w)})});return o}
+function lessons(l){return C[l]||[]}
+function unlocked(l,i){return i===0||(S.done[lessons(l)[i-1].id]||0)>=70}
+function nextLesson(){var a=lessons(S.level);for(var i=0;i<a.length;i++)if((S.done[a[i].id]||0)<70)return a[i];return null}
+function stats(){
+  var by={};S.sessions.forEach(function(x){var k=dk(new Date(x.t));by[k]=(by[k]||0)+x.s});
+  var st=0,c=new Date();if(!by[dk(c)])c=dAgo(c,1);while(by[dk(c)]){st++;c=dAgo(c,1)}
+  var wk=[];for(var i=6;i>=0;i--){var d=dAgo(new Date(),i);wk.push({d:d,m:Math.round((by[dk(d)]||0)/60)})}
+  var sk={};S.sessions.forEach(function(x){if(x.a==null)return;(sk[x.k]=sk[x.k]||[]).push(x.a)});
+  var ks=Object.keys(by).filter(function(k){return by[k]>0}).sort(),best=0,run=0,pv=null;ks.forEach(function(k){var t=new Date(k+"T12:00:00").getTime();run=(pv!==null&&Math.round((t-pv)/864e5)===1)?run+1:1;pv=t;if(run>best)best=run});
+  return {st:st,best:Math.max(best,st),wmin:wk.reduce(function(a,w){return a+w.m},0),wk:wk,today:Math.round((by[dk(new Date())]||0)/60),sk:sk};
+}
+function due(){backfill();var n=Date.now();return S.vocab.filter(function(v){return v.due<=n})}
+function addSent(en,es,alts){if(!S.vocab.some(function(v){return v.en===en}))S.vocab.push({en:en,es:es,box:0,due:Date.now(),ok:0,bad:0,s:1,alts:alts||[]})}
+function addVocab(en,es){if(!S.vocab.some(function(v){return v.en===en}))S.vocab.push({en:en,es:es,box:0,due:Date.now(),ok:0,bad:0})}
+var INT=[0,1,3,7,14,30];
+/* Repaso inteligente */
+function weak(v){return v.bad>v.ok||v.box===0}
+function dueSorted(){var n=Date.now(),a=due().slice();a.sort(function(x,y){var px=x.box*2-Math.min(4,x.bad-x.ok)-Math.min(3,(n-x.due)/864e5),py=y.box*2-Math.min(4,y.bad-y.ok)-Math.min(3,(n-y.due)/864e5);return px-py});
+ if(PS.rl!=null&&a.length>1&&!!a[0].s===PS.rl){for(var i=1;i<Math.min(a.length,6);i++){if(!!a[i].s!==PS.rl){var t=a[i];a.splice(i,1);a.unshift(t);break}}}return a}
+function rvCard(){var a=dueSorted(),v=a[0];if(!v)return null;
+ if(PS.rc&&PS.rc.v&&PS.rc.v.en===v.en&&a.some(function(x){return x===PS.rc.v}))return PS.rc;
+ var m;if(v.s){m=v.box<=1?"ord":(v.box>=3?"dic":"tr")}else{m=weak(v)?"mc":(v.box>=3?"dic":(v.box>=2&&Math.random()<.4?"dic":"tr"))}
+ var c={v:v,m:m,sel:[]};
+ if(m==="mc"){var pool=Array.from(new Set(S.vocab.filter(function(x){return !x.s&&x.en!==v.en}).map(function(x){return x.en}).concat(allWords().map(function(w){return w[0]})))).filter(function(x){return x!==v.en});c.o=shuf(shuf(pool).slice(0,3).concat(v.en))}
+ if(m==="ord"){c.words=shuf(v.en.split(" "));if(v.en.split(" ").length<3)c.m="tr"}
+ PS.rc=c;return c}
+function rvAnswer(ans){var c=rvCard();if(!c)return;var v=c.v,ok=[v.en].concat(v.alts||[]).some(function(x){return nq(x)===nq(ans)});
+ grade(v,ok);var K={mc:"vocabulary",tr:"writing",dic:"listening",ord:"grammar"};S.sessions.push({t:Date.now(),s:8,k:K[c.m]||"vocabulary",a:ok?100:0});
+ if(!ok){var ek=(ans||"—")+" => "+v.en;S.errors[ek]=(S.errors[ek]||0)+1}
+ PS.rl=!!v.s;if(ok)S.xp+=3;dp().r++;PS.rr={v:v,ok:ok,said:null,hit:0,n:0};PS.fb=null;PS.rc=null;PS.show=false;micst="";PS.rn=(PS.rn||0)+1;PS.rk=(PS.rk||0)+(ok?1:0);save();say(v.en);render()}
+
+function grade(v,ok){if(ok){v.ok++;v.box=Math.min(5,v.box+1)}else{v.bad++;v.box=0}v.due=Date.now()+(ok?INT[v.box]*864e5:6e5)}
+var SKL={vocabulary:"Vocabulario",grammar:"Gramática",listening:"Comprensión auditiva",writing:"Escritura",speaking:"Conversación"};
+
+/* Cuenta y nube (Supabase) */
+var SB_URL="https://uuyqunlvmrukomsfpqyc.supabase.co",SB_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InV1eXF1bmx2bXJ1a29tc2ZwcXljIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYxNTAwODUsImV4cCI6MjExMTcyNjA4NX0.hkewhxRsWhaW5S_5wGNGuPxDcmsEseNtMbU-ayAjWBM";
+var SB=null,USER=null,GUEST=false,AUTH_READY=false,authMode="in",authMsg="",authOk=false,authEmail="",authBusy=false,syncSt="",DIRTY=false,pushT=null,pushing=false;
+try{if(window.supabase)SB=window.supabase.createClient(SB_URL,SB_KEY,{auth:{persistSession:true,autoRefreshToken:true}})}catch(e){SB=null}
+function syncLabel(){return {ok:"☁ Guardado en tu cuenta",pending:"☁ Guardando…",sync:"☁ Sincronizando…",error:"⚠ Sin conexión: se guardará luego"}[syncSt]||""}
+function updateSyncBadge(){var e=$("#syn");if(e)e.textContent=syncLabel()}
+function wipeS(extra){Object.keys(S).forEach(function(k){delete S[k]});Object.assign(S,JSON.parse(S0),extra||{})}
+function cloudQueue(){if(!SB||!USER)return;DIRTY=true;syncSt="pending";clearTimeout(pushT);pushT=setTimeout(push,1500);updateSyncBadge()}
+async function push(){
+  if(!SB||!USER||!DIRTY||pushing)return;
+  clearTimeout(pushT);pushing=true;
+  var data=JSON.parse(JSON.stringify(S));delete data.uid;data.chat=(data.chat||[]).slice(-40);
+  var snap=S.ut;
+  try{
+    var r=await SB.from("progreso").upsert({user_id:USER.id,data:data,updated_at:new Date().toISOString()});
+    if(r.error)throw r.error;
+    if(S.ut===snap)DIRTY=false;
+    syncSt=DIRTY?"pending":"ok";
+  }catch(e){syncSt="error"}
+  pushing=false;updateSyncBadge();
+  if(DIRTY&&syncSt==="pending")cloudQueue();
+}
+async function onSignedIn(u){
+  USER=u;GUEST=false;syncSt="sync";
+  if(S.uid&&S.uid!==u.id)wipeS();
+  var r=null;
+  try{r=await SB.from("progreso").select("data").eq("user_id",u.id).maybeSingle()}catch(e){r={error:e}}
+  if(r.error){S.uid=u.id;saveLocal();DIRTY=(S.ut||0)>0;syncSt="error";return}
+  var cd=r.data&&r.data.data;
+  if(cd&&(cd.ut||0)>=(S.ut||0)){wipeS(cd);S.uid=u.id;saveLocal();syncSt="ok";DIRTY=false}
+  else{S.uid=u.id;saveLocal();if((S.ut||0)>0){DIRTY=true;await push()}else syncSt="ok"}
+  document.documentElement.dataset.theme=S.theme==="auto"?"":S.theme;
+}
+async function authInit(){
+  if(SB){
+    try{
+      SB.auth.onAuthStateChange(function(ev){if(ev==="SIGNED_OUT"&&USER){setTimeout(function(){USER=null;render()},0)}if(ev==="PASSWORD_RECOVERY"){setTimeout(async function(){var np=(prompt("Escribe tu nueva contraseña (mínimo 6 caracteres):")||"").trim();if(np.length<6){alert("La contraseña debe tener al menos 6 caracteres. Pide un nuevo enlace.");return}var r=await SB.auth.updateUser({password:np});alert(r.error?"No se pudo cambiar la contraseña: "+r.error.message:"Contraseña actualizada.")},300)}});
+      var r=await SB.auth.getSession();
+      if(r.data&&r.data.session)await onSignedIn(r.data.session.user);
+    }catch(e){}
+  }
+  AUTH_READY=true;render();
+}
+function setAuthMsg(t,ok){authMsg=t;authOk=!!ok;var e=$("#am");if(e){e.textContent=t;e.style.color=ok?"var(--mut)":"var(--bad)"}}
+function authErr(e){var m=String(e&&e.message||"");
+  if(/invalid login/i.test(m))return "Correo o contraseña incorrectos.";
+  if(/not confirmed/i.test(m))return "Primero confirma tu correo con el enlace que te enviamos.";
+  if(/already registered|already been registered/i.test(m))return "Ese correo ya tiene cuenta. Inicia sesión.";
+  if(/rate limit|too many|security purposes/i.test(m))return "Demasiados intentos. Espera un momento e inténtalo de nuevo.";
+  if(/password/i.test(m)&&/6|short|weak/i.test(m))return "La contraseña es muy corta o débil.";
+  if(/email/i.test(m)&&/invalid/i.test(m))return "Ese correo no parece válido.";
+  return "No se pudo completar ("+m+").";
+}
+function vBoot(){return '<main><p class="mut" style="text-align:center;margin-top:90px">Cargando…</p></main>'}
+function vLogin(){
+  var up=authMode==="up",MI='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>',LI='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>',EY='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>';
+  return '<main class="auth"><div class="ah"><span class="al" aria-hidden="true"><svg viewBox="0 0 48 48" width="42" height="42" fill="none"><path d="M10 11h22a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6H21l-8 6v-6h-3a6 6 0 0 1-6-6V17a6 6 0 0 1 6-6Z" fill="#fff"/><text x="22" y="29" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="800" fill="#1d4ed8">Aa</text><path d="M38 3l1.7 4.3L44 9l-4.3 1.7L38 15l-1.7-4.3L32 9l4.3-1.7Z" fill="#fde047"/></svg></span><h1>English AI</h1><p>'+(up?"Crea tu cuenta para guardar tu progreso en la nube.":"Inicia sesión para continuar donde lo dejaste.")+'</p><div class="ach"><span>☁️ Progreso en la nube</span><span>🔥 Rachas</span><span>🏆 Rangos</span></div></div>'+
+  '<div class="cd ac2"><h2 class="at">'+(up?"Crear cuenta":"Bienvenido de nuevo")+'</h2><label class="fld">Correo<span class="fw">'+MI+'<input id="em" type="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" placeholder="tucorreo@ejemplo.com" value="'+esc(authEmail)+'"></span></label><label class="fld">Contraseña<span class="fw">'+LI+'<input id="pw" type="password" autocomplete="'+(up?"new-password":"current-password")+'" placeholder="Mínimo 6 caracteres"><button type="button" class="eye" data-a="pwtog" aria-label="Mostrar u ocultar contraseña">'+EY+'</button></span></label><p id="am" class="sm" role="alert" style="min-height:22px;margin:10px 0 0;color:var('+(authOk?"--mut":"--bad")+')">'+esc(authMsg)+'</p><button class="p wide" id="lg" data-a="login"'+(SB?"":" disabled")+'>'+(up?"Crear cuenta":"Iniciar sesión")+'</button>'+(up?'':'<p style="text-align:center;margin:12px 0 0"><button class="lnk" data-a="forgot">¿Olvidaste tu contraseña?</button></p>')+'</div>'+
+  (SB?'':'<div class="note" style="margin-top:14px">No se pudo cargar el servicio de cuentas (sin internet o bloqueado). Puedes usar la app sin cuenta; el progreso se guardará solo en este dispositivo.<div style="margin-top:10px"><button data-a="guest">Continuar sin cuenta</button></div></div>')+
+  '<p class="sm mut" style="text-align:center;margin-top:18px">'+(up?"¿Ya tienes cuenta?":"¿Aún no tienes cuenta?")+' <button class="lnk" data-a="authmode">'+(up?"Iniciar sesión":"Crear cuenta")+'</button></p><p class="sm mut af">🔒 Guardamos tu correo y tu progreso solo para tu cuenta. Puedes borrar tus datos en Ajustes.</p></main>';
+}
+function vCuenta(){
+  if(USER)return '<div class="cd" style="margin-top:20px"><h2 class="ct">Cuenta</h2><p class="sm" style="margin:0">'+esc(USER.email||"")+'</p><p class="sm mut" id="syn">'+syncLabel()+'</p><div class="row" style="margin-top:10px"><button data-a="syncnow">Sincronizar ahora</button><button data-a="logout">Cerrar sesión</button></div></div>';
+  return '<div class="cd" style="margin-top:20px"><h2 class="ct">Cuenta</h2><p class="sm mut">Estás usando la app sin cuenta: tu progreso solo está en este dispositivo.</p><button class="p" data-a="tologin">Iniciar sesión</button></div>';
+}
+
+/* Ejercicios */
+function mk(l){
+  var pool=allWords(),out=[];
+  function opts(a,key){var d=shuf(Array.from(new Set(pool.filter(function(w){return w[key]!==a[key]}).map(function(w){return w[key]})))).slice(0,3);return shuf(d.concat(a[key]))}
+  l.w.forEach(function(w,i){
+    out.push({t:"c",k:"vocabulary",q:"¿Cómo se dice “"+w[1]+"” en inglés?",o:opts(w,0),a:w[0],w:w});
+    if(i<2)out.push({t:"c",k:"listening",q:"Escucha y elige lo que oyes",say:w[0],o:opts(w,0),a:w[0],w:w});
+    if(i===1||i===3)out.push({t:"t",k:"writing",q:"Escribe en inglés: “"+w[1]+"”",hint:"Empieza con “"+w[0].charAt(0)+"” · "+w[0].replace(/ /g,"").length+" letras",a:w[0],w:w});
+    if(i===l.w.length-1)out.push({t:"s",k:"speaking",q:"Escucha y di la palabra en voz alta",say:w[0],a:w[0]});
+    if(i===2)out.push({t:"t",k:"listening",dict:true,q:"Escucha y escribe la palabra",say:w[0],hint:"Pulsa 🔊 o 🐢 las veces que necesites",free:true,a:w[0],w:w});
+  });
+  l.s.forEach(function(s,i){
+    out.push({t:"o",k:"grammar",q:"Ordena la frase: “"+s[1]+"”",words:shuf(s[0].split(" ")),a:s[0],alts:s[2]||[],sv:s});
+    if(i===0){var ws=s[0].split(" "),bi=ws.length>2?1:0,cl=function(x){return x.replace(/[^A-Za-z0-9'’-]/g,"")},ans=cl(ws[bi]);ws[bi]="_____";
+      var dis=shuf(Array.from(new Set(l.s.map(function(x){return x[0]}).join(" ").split(" ").concat(l.w.map(function(w){return w[0]})).map(cl).filter(function(x){return x.length>1&&norm(x)!==norm(ans)})))).slice(0,3);
+      out.push({t:"c",k:"grammar",q:"Completa: "+ws.join(" "),o:shuf(dis.concat(ans)),a:ans})}
+    if(i===Math.min(1,l.s.length-1)||(l.s.length>=3&&i===l.s.length-1))out.push({t:"t",k:"listening",dict:true,q:"Escucha y escribe la frase",say:s[0],hint:"Son "+s[0].split(" ").length+" palabras · pulsa 🔊 o 🐢 las veces que necesites",free:true,a:s[0],alts:s[2]||[],sv:s});
+    if(i===0)out.push({t:"s",k:"speaking",q:"Escucha y di la frase en voz alta",say:s[0],a:s[0],alts:s[2]||[]});
+    if(i===Math.min(1,l.s.length-1)){var gw=s[0].split(" "),gi=gw.length>2?gw.length-1:0,ga=gw[gi].replace(/[^A-Za-z0-9'’-]/g,"");if(ga){gw[gi]="_____";out.push({t:"t",k:"writing",q:"Escribe la palabra que falta: "+gw.join(" "),hint:"Significa: “"+s[1]+"” · empieza con “"+ga.charAt(0)+"”",a:ga})}}
+    if(i===l.s.length-1)out.push({t:"t",k:"writing",q:"Traduce al inglés: “"+s[1]+"”",hint:"Empieza con: “"+s[0].split(" ").slice(0,2).join(" ")+"…”",a:s[0],alts:s[2]||[],sv:s});
+  });
+  return shuf(out);
+}
+function startLesson(id){var l=null;LV.forEach(function(v){lessons(v).forEach(function(x){if(x.id===id)l=x})});R={l:l,items:mk(l),i:0,ok:0,hl:3,hu:{},dr:"",t0:Date.now(),res:null,sel:[],sk:{}};go("leccion");var f0=R.items[0];if(f0&&f0.dict)say(f0.say)}
+function check(ans){
+  var it=R.items[R.i],ok=[it.a].concat(it.alts||[]).some(function(x){return nq(x)===nq(ans)});
+  R.res={ok:ok,ans:ans};if(ok)R.ok++;else{(R.miss=R.miss||[]).push({q:it.q,a:it.a,y:ans});if(it.t==="o"||it.t==="t"){var ek=(ans||"—")+" => "+it.a;S.errors[ek]=(S.errors[ek]||0)+1}}
+  var s=R.sk[it.k]=R.sk[it.k]||{ok:0,n:0};s.n++;if(ok)s.ok++;
+  if(it.w)addVocab(it.w[0],it.w[1]);
+  if(it.sv&&!ok){addSent(it.sv[0],it.sv[1],it.sv[2]);var sv=S.vocab.filter(function(x){return x.en===it.sv[0]})[0];if(sv)grade(sv,false)}
+  if(it.w&&!ok){var v=S.vocab.filter(function(x){return x.en===it.w[0]})[0];if(v)grade(v,false)}
+  render();
+  if(it.k==="vocabulary"||it.k==="listening"||it.t==="o"||it.t==="t")say(it.a);
+}
+function finish(){
+  var secs=Math.max(10,Math.round((Date.now()-R.t0)/1000)),ks=Object.keys(R.sk),score=Math.round(R.ok/R.items.length*100);
+  ks.forEach(function(k){S.sessions.push({t:Date.now(),s:Math.round(secs/ks.length),k:k,a:Math.round(R.sk[k].ok/R.sk[k].n*100)})});
+  var prev=S.done[R.l.id]||0;R.bonus=(prev<70&&score>=70)?12:0;S.xp+=R.ok*6+R.bonus;dp().l++;S.done[R.l.id]=Math.max(S.done[R.l.id]||0,score);
+  R.l.w.forEach(function(w){addVocab(w[0],w[1])});R.l.s.forEach(function(p){addSent(p[0],p[1],p[2])});save();R.fin=score;render();
+}
+
+/* Vistas */
+function bar(v,m){return '<div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="'+m+'" aria-valuenow="'+Math.min(v,m)+'"><i style="width:'+(m?Math.min(100,v/m*100):0)+'%"></i></div>'}
+function vPlacement(){
+ if(!PS.started){
+  return '<main><section class="hero"><h1>Evaluación de nivel</h1><p>Una prueba adaptativa de 24 preguntas. La dificultad cambia según tus respuestas y combina gramática, vocabulario, comprensión auditiva y pronunciación. Incluye 4 preguntas en las que tendrás que decir una frase en voz alta, así que activa el micrófono.</p><button class="p" data-a="startpt">Comenzar evaluación</button></section><p class="sm mut" style="margin-top:14px">Cada intento genera preguntas y opciones distintas. Responde sin traductor para obtener una estimación más precisa.</p></main>';
+ }
+ if(PS.finished){
+  var lvl=PL_LEVELS[PS.result],pct=Math.round(PS.correct/PS.n*100);
+  return '<main><h1>Tu nivel estimado: '+lvl+'</h1><p class="mut">Resultado adaptativo · '+PS.correct+' de '+PS.n+' respuestas correctas ('+pct+'%).</p><div class="cd"><h2 class="ct">Desempeño por nivel</h2>'+PL_LEVELS.map(function(l,i){var d=PS.by[l],a=d&&d.n?Math.round(d.ok/d.n*100):null;return '<p class="row sm"><span class="g">'+l+'</span><span class="mut">'+(a===null?'No evaluado':a+'% ('+d.ok+'/'+d.n+')')+'</span></p>'+(a===null?'':bar(a,100))}).join('')+''+(function(){var sp=PS.answers.filter(function(a){return a.k==="speaking"}),ok=sp.filter(function(a){return a.ok}).length;return sp.length?'<div class="cd" style="margin-top:14px"><h2 class="ct">Pronunciación</h2><p class="row sm"><span class="g">Frases bien pronunciadas</span><span class="mut">'+ok+' de '+sp.length+'</span></p>'+bar(Math.round(ok/sp.length*100),100)+'</div>':''})()+'<p class="note" style="margin-top:14px">Es una estimación inicial basada en dificultad, aciertos y habilidades muestreadas. La precisión mejora con tus actividades de lectura, escucha, escritura y conversación.</p><div class="row" style="margin-top:16px"><button class="p" data-a="setlevel" data-v="'+lvl+'">Comenzar mi ruta '+lvl+'</button><button data-a="retest">Repetir test</button></div></main>';
+ }
+ var it=PS.item,answered=PS.res!==null,idx=PS.i;
+ var h='<main><div class="row"><span class="g sm mut">Evaluación adaptativa</span><span class="sm mut">'+(idx+1)+' / '+PS.n+' · '+it.level+'</span></div>'+bar(idx,PS.n)+'<h1 style="font-size:1.35rem;margin-top:24px">'+esc(it.q)+'</h1><p class="sm mut">Habilidad: '+(it.k==="grammar"?"Gramática":it.k==="vocabulary"?"Vocabulario":it.k==="listening"?"Comprensión auditiva":it.k==="speaking"?"Pronunciación":"Comprensión contextual")+'</p>';
+ if(it.audio)h+=spkBig(it.audio);
+ if(it.k==="speaking"){
+  h+='<p style="font-size:1.6rem;font-weight:600;margin:16px 0;line-height:1.3">'+esc(it.a)+'</p><div class="row"><button data-a="say" data-v="'+esc(it.a)+'">▶ Escuchar</button><button data-a="slow" data-v="'+esc(it.a)+'">🐢 Más lento</button>'+(answered?'':'<button class="p" data-a="ptmic">🎤 Grabar</button>')+'</div>';
+  if(!answered){
+   h+='<p class="sm mut" role="status" id="mst">'+micMsg(micst)+'</p>';
+   if(PS.tr)h+='<div class="note" style="margin-top:10px">Se reconoció: <strong style="color:var(--fg)">'+esc(PS.tr.said||"(nada)")+'</strong> · '+PS.tr.hit+' de '+PS.tr.n+' palabras coinciden. Tienes un intento más: escucha el modelo en modo lento y repítelo.</div>';
+   if(micst.indexOf("error")===0)h+='<p><button data-a="ptskip">No puedo usar el micrófono ahora, omitir</button></p>';
+  }
+ }
+ h+=it.o.map(function(o){var c="";if(answered){if(norm(o)===norm(it.a))c=" ok";else if(norm(o)===norm(PS.res.ans))c=" bad"}return '<button class="opt'+c+'" data-a="pt" data-v="'+esc(o)+'"'+(answered?" disabled":"")+'>'+esc(o)+'</button>'}).join("");
+ if(answered){
+  var isp=it.k==="speaking",head=isp?(PS.res.skip?"Pregunta omitida":PS.res.ok?"Buena pronunciación":"Necesita práctica"):(PS.res.ok?"Correcto":"Respuesta correcta: "+esc(it.a));
+  h+=fbPanel(PS.res.ok,head,isp?"":it.a,(isp&&PS.sp?'<p class="sm">Se reconoció: <strong>'+esc(PS.sp.said||"(nada)")+'</strong> · '+PS.sp.hit+' de '+PS.sp.n+' palabras coinciden.</p>':'')+'<p class="sm" style="margin:6px 0 0">'+esc(it.ex)+'</p>','<button class="p btn-go" data-a="ptnext">'+(idx+1>=PS.n?"Ver resultado":"Continuar")+'</button>');
+ }
+ if(!answered&&idx>0)h+='<p class="sm mut">La prueba ajusta la dificultad según tu desempeño. No te preocupes si aparecen preguntas difíciles.</p>';
+ return h+'</main>';
+}
+var IC={
+inicio:"M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z",
+aprender:"M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 19V5M9 7h6",
+profesor:"M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z",
+repaso:"M4 4v6h6M20 20v-6h-6M20 9A8 8 0 0 0 6 6L4 10M4 15a8 8 0 0 0 14 3l2-4",
+pron:"M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0M12 18v3",
+ajustes:"M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM19.4 15l1.6 1-2 3.4-1.8-.7a7 7 0 0 1-1.7 1L15 21h-4l-.5-2.3a7 7 0 0 1-1.7-1l-1.8.7-2-3.4 1.6-1a7 7 0 0 1 0-2l-1.6-1 2-3.4 1.8.7a7 7 0 0 1 1.7-1L11 3h4l.5 2.3a7 7 0 0 1 1.7 1l1.8-.7 2 3.4-1.6 1a7 7 0 0 1 0 2z",
+check:"M5 12l5 5L20 7",play:"M7 4l13 8-13 8z",arrow:"M5 12h14M13 6l6 6-6 6",moon:"M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z",
+star:"M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z",
+flame:"M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z",
+target:"M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"
+};
+function ic(n,s){return '<svg class="ic" width="'+(s||20)+'" height="'+(s||20)+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+IC[n]+'"/></svg>'}
+function vInicio(){
+  var st=stats(),nl=nextLesson(),d=due().length,L=lessons(S.level),dn=L.filter(function(l){return (S.done[l.id]||0)>=70}).length,keys=Object.keys(st.sk);
+  var mx=Math.max(S.goal,Math.max.apply(null,st.wk.map(function(w){return w.m})));
+  var errs=Object.keys(S.errors).sort(function(a,b){return S.errors[b]-S.errors[a]}).slice(0,3);
+  var pct=L.length?Math.round(dn/L.length*100):0,CF=2*Math.PI*52;
+  var pts=st.wk.map(function(w,i){return [10+i*46.67,108-(w.m/mx)*88]});
+  var line=pts.map(function(p){return p[0].toFixed(1)+","+p[1].toFixed(1)}).join(" ");
+  var wd=new Intl.DateTimeFormat("es",{weekday:"narrow"});
+  function sc(c,i,v,l){return '<div class="cd sc"><span class="bub" style="--c:'+c+'">'+ic(i,22)+'</span><div><b>'+v+'</b><span>'+l+'</span></div></div>'}
+  function tl(c,i,t,s,a,v){return '<button class="tl" style="--c:'+c+'" data-a="'+a+'"'+(v?' data-v="'+v+'"':'')+'><span class="bub">'+ic(i,22)+'</span><span class="tx"><b>'+t+'</b><small>'+s+'</small></span>'+ic("arrow",18)+'</button>'}
+
+  var pi=planInfo(),rk=rank(S.xp),nm=null;Object.keys(MS).forEach(function(m){if(nm===null&&+m>st.st)nm=+m});
+  function tk(ok,t,sub,a,v){return '<button class="tl" style="--c:'+(ok?"#16a34a":"#2563eb")+'" data-a="'+a+'"'+(v?' data-v="'+v+'"':'')+'><span class="bub">'+(ok?ic("check",22):ic("arrow",22))+'</span><span class="tx"><b>'+t+'</b><small>'+sub+'</small></span></button>'}
+  var fresh=(S.fresh||[]).length?'<div class="cd" role="status"><b>'+S.fresh.map(esc).join('<br>')+'</b><p><button class="p" data-a="dismiss">¡Genial!</button></p></div>':'';
+  var planH='<div class="cd" style="margin-top:14px"><h2 class="ct">Plan de hoy</h2><p class="sm mut">Complétalo para ganar +18 XP extra y mantener tu racha.</p><div class="tools">'
+   +tk(pi.lOk,"Hacer 1 lección",pi.lOk?"Hecho":(nl?esc(nl.t):"Sin lecciones pendientes"),nl?"lesson":"go",nl?nl.id:"aprender")
+   +tk(pi.rOk,"Repasar "+pi.rt+(pi.rt===1?" palabra":" palabras"),pi.rt===0?"Nada pendiente hoy":pi.d.r+" de "+pi.rt,"go","repaso")
+   +tk(pi.pOk,"Pronunciar 3 veces",Math.min(3,pi.d.p)+" de 3","go","pron")+'</div>'+(pi.d.b?'<p class="note" style="margin-top:10px">🎯 Plan completado: +18 XP ganados hoy.</p>':'')+'</div>';
+  var rkP=rk.next?Math.round((S.xp-rk.from)/(rk.to-rk.from)*100):100,rkC=2*Math.PI*40;
+  var XPW=[["+6","acierto en lección"],["+12","primera vez que completas una lección"],["+3","acierto en repaso"],["+6","pronunciar bien"],["+12","meta diaria"],["+18","plan del día"]];
+  var rkH='<div class="cd rkc" style="--c:'+rk.c+'"><h2 class="ct">Tu rango</h2><div class="rkh"><div class="rkb"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="color-mix(in srgb,var(--fg) 9%,transparent)" stroke-width="8"/><circle cx="50" cy="50" r="40" fill="none" stroke="var(--c)" stroke-width="8" stroke-linecap="round" stroke-dasharray="'+(rkP/100*rkC).toFixed(1)+' '+rkC.toFixed(1)+'" transform="rotate(-90 50 50)"/></svg><span>'+rk.ic+'</span></div><div class="rkt"><small>Rango '+(rk.i+1)+' de '+RANKS.length+'</small><b>'+rk.name+'</b><span>'+S.xp+' XP en total</span></div></div>'+(rk.next?'<div class="rkm"><span>'+(rk.to-S.xp)+' XP para <b>'+rk.next+'</b> '+RK_IC[rk.i+1]+'</span><span>'+rkP+'%</span></div>'+bar(S.xp-rk.from,rk.to-rk.from)+'<div class="rkm sm mut"><span>'+rk.from+'</span><span>'+rk.to+'</span></div>':'<p class="sm mut">¡Rango máximo alcanzado! 👑</p>')+'<ol class="rkl">'+RANKS.map(function(r,k){var d=k<rk.i,c=k===rk.i;return '<li class="'+(d?'dn':c?'cur':'')+'" style="--c:'+RK_C[k]+'"'+(c?' aria-current="step"':'')+'><span>'+(d?ic("check",16):RK_IC[k])+'</span><b>'+r[1]+'</b><small>'+r[0]+' XP</small></li>'}).join('')+'</ol><h3 class="xpt">Cómo ganar XP</h3><div class="xpg">'+XPW.map(function(x){return '<div><b>'+x[0]+'</b><span>'+x[1]+'</span></div>'}).join('')+'</div></div>';
+  var atRec=st.st>0&&st.st>=st.best,recH='<div class="rec'+(atRec?' new':'')+'"><span class="tr">'+(atRec?'🏆':'🥇')+'</span><div class="rt"><small>Tu récord de racha</small><b class="rn">'+st.best+(st.best===1?' día':' días')+'</b>'+(st.best===0?'<small>Estudia hoy para empezar tu primer récord.</small>':atRec?'<small>🔥 ¡Estás en tu récord! Cada día nuevo lo supera.</small>':'<small>Te faltan '+(st.best-st.st+1)+(st.best-st.st+1===1?' día':' días')+' para superarlo.</small>'+bar(st.st,st.best))+'</div></div>';
+  var stH=recH+(st.st>0&&st.today===0?'<p class="note" style="margin:10px 0">⚠️ Practica hoy para no perder tu racha de '+st.st+(st.st===1?" día":" días")+'.</p>':'')+(nm?'<p class="sm mut" style="margin-top:10px">Siguiente premio: '+nm+' días (+'+MS[nm]+' XP) · te faltan '+(nm-st.st)+'.</p>':'')+'<p class="sm mut">Esta semana: '+st.wmin+' min de estudio.</p>';
+  var h='<main class="dash"><div class="top"><span class="bm"><i class="bi"><svg viewBox="0 0 48 48" width="22" height="22" fill="none" aria-hidden="true"><path d="M10 11h22a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6H21l-8 6v-6h-3a6 6 0 0 1-6-6V17a6 6 0 0 1 6-6Z" fill="#fff"/><text x="22" y="29" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="800" fill="#1d4ed8">Aa</text><path d="M38 3l1.7 4.3L44 9l-4.3 1.7L38 15l-1.7-4.3L32 9l4.3-1.7Z" fill="#fde047"/></svg></i><b>English AI</b></span><span id="syn" class="sm mut" style="margin-right:auto;margin-left:10px">'+syncLabel()+'</span><button class="ib" data-a="theme" aria-label="Cambiar tema">'+ic("moon")+'</button><button class="av" data-a="go" data-v="ajustes" aria-label="Ajustes"><span>'+esc((S.name||"?").charAt(0).toUpperCase())+'</span>'+(S.name?'<b>'+esc(S.name)+'</b>':'')+'</button></div>';
+  h+='<section class="hero2"><h1>¡Hola'+(S.name?", "+esc(S.name):"")+'! 👋</h1><p>Sigue aprendiendo inglés y alcanza tus metas.</p>'+(nl?'<button class="bt" data-a="lesson" data-v="'+nl.id+'">'+ic("play",16)+(dn?"Continuar aprendiendo":"Empezar a aprender")+'</button>':L.length?'<button class="bt" data-a="retest">Repetir evaluación</button>':'<button class="bt" data-a="go" data-v="repaso">Ir al repaso</button>')+'</section>';
+  h+='<div class="stats">'+sc("#2563eb","aprender",dn+'/'+L.length,"Lecciones completadas")+sc("#7c3aed","star",S.xp,"XP · "+rank(S.xp).name)+sc("#16a34a","flame",st.st+" "+(st.st===1?"día":"días"),"Racha · 🏆 récord "+st.best)+sc("#f97316","target",S.level,"Nivel actual")+'</div>';
+  h+=fresh+planH;
+  h+='<div class="g3"><div class="cd"><h2 class="ct">Tu progreso</h2><div class="pg"><div class="rgw"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" fill="none" stroke="color-mix(in srgb,var(--fg) 9%,transparent)" stroke-width="12"/><circle cx="60" cy="60" r="52" fill="none" stroke="var(--ac)" stroke-width="12" stroke-linecap="round" stroke-dasharray="'+(pct/100*CF).toFixed(1)+' '+CF.toFixed(1)+'" transform="rotate(-90 60 60)"/></svg><div><b>'+pct+'%</b><small>Completado</small></div></div><div class="pgs"><div><b>'+dn+'/'+L.length+'</b><span>lecciones</span></div><div><b>'+st.wmin+' min</b><span>esta semana</span></div><div><b>'+st.best+'</b><span>mejor racha</span></div></div></div>'+
+  '<div class="chw"><svg class="ch" viewBox="0 0 300 120" role="img" aria-label="Minutos de estudio de los últimos 7 días"><defs><linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ac)" stop-opacity=".28"/><stop offset="1" stop-color="var(--ac)" stop-opacity="0"/></linearGradient></defs><polygon points="10,112 '+line+' 290,112" fill="url(#ag)"/><polyline points="'+line+'" fill="none" stroke="var(--ac)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>'+pts.map(function(p){return '<circle cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" r="3.5" fill="var(--card)" stroke="var(--ac)" stroke-width="2"/>'}).join("")+'</svg><div class="cdl">'+st.wk.map(function(w){return '<span>'+wd.format(w.d).toUpperCase()+'</span>'}).join("")+'</div></div>'+
+  '<p class="sm mut" style="margin-top:12px">Ruta '+S.level+': '+dn+' de '+L.length+' lecciones. Minutos por día, últimos 7 días.</p>'+(S.sessions.length?'':'<p class="note" style="margin-top:10px">Tus estadísticas aparecerán aquí cuando termines tu primera lección.</p>')+'</div>';
+  h+='<div class="cd"><h2 class="ct">Racha de estudio</h2><div class="row"><span class="fl">'+ic("flame",56)+'</span><div><b class="big">'+st.st+'</b><span class="sm mut">'+(st.st===1?"día consecutivo":"días consecutivos")+'</span></div></div><p class="note" style="margin:14px 0 10px">'+(st.today>=S.goal?"Objetivo diario cumplido.":"Te faltan "+(S.goal-st.today)+" min para tu objetivo de "+S.goal+" min.")+'</p>'+bar(st.today,S.goal)+'<div class="days">'+st.wk.map(function(w){return '<div><span>'+wd.format(w.d).toUpperCase()+'</span><i class="'+(w.m>0?"on":"")+'">'+(w.m>0?ic("check",14):"")+'</i></div>'}).join("")+'</div>'+stH+'</div>'+rkH;
+  h+='<div class="cd"><h2 class="ct">Próxima lección</h2>'+(nl?'<h3 class="nt">'+esc(nl.t)+'</h3><p class="mut">'+esc(nl.o)+'</p><button class="p wide" data-a="lesson" data-v="'+nl.id+'">'+(dn?"Continuar":"Comenzar lección")+ic("arrow",18)+'</button>':L.length?'<h3 class="nt">Completaste el nivel '+S.level+'</h3><p class="mut">Repite la evaluación para ver si puedes avanzar.</p><button class="p wide" data-a="retest">Repetir evaluación</button>':'<h3 class="nt">Sin lecciones para este nivel</h3><p class="mut">El contenido de este nivel aún no está disponible. Practica con el profesor.</p>')+'</div></div>';
+  h+='<h2 class="ct sec">Tus herramientas</h2><div class="tools">'+tl("#16a34a","repaso","Repaso",S.vocab.length?(d?d+(d===1?" pendiente":" pendientes"):"Nada pendiente"):"Tus palabras y frases se guardan aquí","go","repaso")+tl("#7c3aed","pron","Pronunciación","Escucha, graba y compara","go","pron")+tl("#f97316","target","Evaluación de nivel","Repite tu prueba de nivel","retest")+'</div>';
+  h+='<div class="g2"><div class="cd"><h2 class="ct">Precisión por habilidad</h2>'+(keys.length?keys.map(function(k){var a=Math.round(st.sk[k].reduce(function(x,y){return x+y},0)/st.sk[k].length);return '<div class="row sm" style="margin-top:8px"><span class="g">'+(SKL[k]||k)+'</span><span class="mut">'+a+'% · '+st.sk[k].length+'</span></div>'+bar(a,100)}).join(""):'<p class="mut">Aún no hay sesiones suficientes.</p>')+'</div>'+(errs.length?'<div class="cd"><h2 class="ct">Errores frecuentes</h2><div class="list">'+errs.map(function(e){return '<div class="sm">'+esc(e)+' <span class="mut">(×'+S.errors[e]+')</span></div>'}).join("")+'</div></div>':'')+'</div>';
+  return h+'</main>';
+}
+function vWords(l){return '<details class="wl"><summary class="sm mut" style="cursor:pointer;min-height:36px">Ver palabras y escuchar ('+l.w.length+')</summary><div class="list">'+l.w.map(function(w){return '<div class="row"><span class="g"><b>'+esc(w[0])+'</b> <span class="mut sm">· '+esc(w[1])+'</span></span>'+pb(w[0],1)+'</div>'}).join("")+'</div></details>'}
+function vAprender(){
+  var h='<main><h1>Aprender</h1><p class="mut">Una lección se completa con 70 % de aciertos o más.</p>';
+  LV.forEach(function(l){
+    var a=lessons(l);if(!a.length&&l!==S.level)return;
+    var allDone=a.length&&a.every(function(x){return (S.done[x.id]||0)>=70});h+='<h2>Nivel '+l+(allDone?' <span class="badge-ok">✓ Completado</span>':'')+'</h2>';
+    if(!a.length){h+='<p class="note">Contenido de este nivel pendiente.</p>';return}
+    var ok=LV.indexOf(l)<=LV.indexOf(S.level);
+    h+='<div class="list">'+a.map(function(x,i){var sc=S.done[x.id],u=ok&&(LV.indexOf(l)<LV.indexOf(S.level)||unlocked(l,i));return '<div class="row'+(u?"":" lock")+'"><div class="g"><h3>'+esc(x.t)+'</h3><p class="sm mut">'+esc(x.o)+(sc!=null?' · mejor resultado '+sc+'%':'')+'</p>'+(sc!=null&&sc>=70?'<p class="sm"><span class="badge-ok">✓ Completado</span></p>':'')+(u?vWords(x):'')+'</div>'+(u?'<button data-a="lesson" data-v="'+x.id+'">'+(sc!=null?"Repetir":"Empezar")+'</button>':'<span class="sm mut">'+(ok?"Completa la anterior":"Nivel superior")+'</span>')+'</div>'}).join("")+'</div>';
+  });
+  return h+'</main>';
+}
+function missHtml(){if(!R.miss||!R.miss.length)return "";return '<div class="cd" style="margin:14px 0"><h2 class="ct">Para repasar</h2><div class="list">'+R.miss.map(function(m){return '<div class="sm">'+esc(m.q)+'<br><span style="color:var(--bad)">Tu respuesta: '+esc(m.y||"—")+'</span><br><span style="color:var(--ok)">Correcta: '+esc(m.a)+"</span></div>"}).join("")+"</div></div>"}
+function dictDiff(t,a){var tw=t.split(/\s+/),tn=tw.map(norm),an=norm(a).split(" ").filter(Boolean),m=[],i,j;for(i=0;i<=tn.length;i++){m.push([]);for(j=0;j<=an.length;j++)m[i][j]=0}for(i=1;i<=tn.length;i++)for(j=1;j<=an.length;j++)m[i][j]=tn[i-1]===an[j-1]?m[i-1][j-1]+1:Math.max(m[i-1][j],m[i][j-1]);var hit=[],x=tn.length,y=an.length;while(x>0&&y>0){if(tn[x-1]===an[y-1]){hit[x-1]=1;x--;y--}else if(m[x-1][y]>=m[x][y-1])x--;else y--}return '<p class="sm" style="margin:10px 0 0">'+tw.map(function(w,k){return '<span class="dw '+(hit[k]?"g":"b")+'">'+esc(w)+'</span>'}).join(" ")+'</p><p class="sm mut" style="margin:6px 0 0">Tú escribiste: '+(esc(a)||"—")+'</p>'}
+function vLeccion(){
+  if(!R)return vAprender();
+  if(R.fin!=null){var good=R.fin>=70;return '<main><h1>'+(good?"Lección completada":"Casi")+'</h1><p style="font-size:2rem;margin:8px 0">'+R.fin+'%</p><p class="mut">'+(good?"Ganaste "+(R.ok*6+(R.bonus||0))+" XP"+(R.bonus?" (incluye +12 por completar la lección)":"")+" y las palabras se guardaron en tu repaso.":"Necesitas 70 % para avanzar. Repásala y vuelve a intentarlo.")+'</p>'+missHtml()+'<div class="row"><button class="p" data-a="go" data-v="'+(good?"inicio":"aprender")+'">Continuar</button><button data-a="lesson" data-v="'+R.l.id+'">Repetir</button></div></main>'}
+  var it=R.items[R.i],h='<main><div class="row"><button data-a="go" data-v="aprender" aria-label="Salir de la lección">Salir</button><div class="g">'+bar(R.i,R.items.length)+'</div></div><h1 style="margin-top:20px;font-size:1.3rem">'+esc(it.q)+'</h1>';
+  if(it.say)h+=spkBig(it.say);
+  if(it.t==="c")if(it.audio)h+=spkBig(it.audio);
+ if(it.o)h+=it.o.map(function(o){var c="";if(R.res){if(norm(o)===norm(it.a))c=" ok";else if(norm(o)===norm(R.res.ans))c=" bad"}return '<button class="opt'+c+'" data-a="pick" data-v="'+esc(o)+'"'+(R.res?" disabled":"")+'>'+esc(o)+'</button>'}).join("");
+  if(it.t==="o"){h+='<div style="min-height:56px;border-bottom:1px solid var(--line);margin:14px 0">'+R.sel.map(function(w,i){return '<button class="chip" data-a="unsel" data-v="'+i+'"'+(R.res?" disabled":"")+'>'+esc(w)+'</button>'}).join("")+'</div>';
+    var used=R.sel.slice();h+=it.words.map(function(w,i){var u=used.indexOf(w);if(u>-1){used.splice(u,1);return ""}return '<button class="chip" data-a="sel" data-v="'+esc(w)+'"'+(R.res?" disabled":"")+'>'+esc(w)+'</button>'}).join("");
+    if(!R.res)h+='<p><button class="p" data-a="chk" '+(R.sel.length?"":"disabled")+'>Comprobar</button></p>'}
+  if(it.t==="t"){h+='<input id="ti" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Tu respuesta"'+(it.dict?' placeholder="Escribe lo que oyes…"':"")+(R.res?" disabled":"")+' value="'+(R.res?esc(R.res.ans):esc(R.dr||""))+'">';if(it.hint&&!R.res){if(it.free)h+='<p class="sm mut">💡 '+esc(it.hint)+'</p>';else if(it.hu)h+='<p class="sm mut">💡 '+esc(it.hint)+'</p>';else h+='<p><button data-a="hint"'+(R.hl>0?"":" disabled")+'>💡 Pista · '+(R.hl>0?R.hl+(R.hl===1?" restante":" restantes"):"sin pistas")+'</button></p>'}if(!R.res)h+='<p><button class="p" data-a="chk">Comprobar</button></p>'}
+  if(it.t==="s"){h+='<p style="font-size:'+(it.a.length>50?"1.2rem":"1.8rem")+';margin:14px 0">'+esc(it.a)+'</p>';
+    if(!R.res)h+='<div class="row"><button class="p" data-a="lmic">🎤 Grabar</button><button data-a="lskip">Omitir</button></div><p class="sm mut" role="status">'+micMsg(micst)+'</p>';
+    if(R.sp&&!R.res)h+='<div class="note" style="margin-top:10px">Se reconoció: <strong style="color:var(--fg)">'+(esc(R.sp.said)||"—")+'</strong><br>'+R.sp.hit+' de '+R.sp.n+' palabras coinciden. Escucha el modelo y vuelve a intentarlo.</div>'}
+  if(R.res)h+=fbPanel(R.res.ok,R.res.ok?"¡Correcto!":"Respuesta correcta:",it.a,(it.dict&&!R.res.ok?dictDiff(it.a,R.res.ans):""),'<button class="p btn-go" data-a="next">'+(R.i+1>=R.items.length?"Ver resultado":"Continuar")+'</button>');
+  return h+'</main>';
+}
+function vRepaso(){
+  var d=due();
+  if(!S.vocab.length)return '<main><h1>Repaso</h1><p class="note">Todavía no tienes palabras. Completa una lección y se guardarán aquí.</p></main>';
+  if(PS.rr){var q=PS.rr,v=q.v,done=q.said!=null,stuck=micst&&micst!=="listening"&&micst!=="idle";
+    return '<main><h1>Repaso</h1><div class="fb'+(q.ok?"":" bad")+'" role="alert"><b class="ft">'+(q.ok?"¡Correcto!":"Respuesta correcta:")+'</b></div><div class="note" style="text-align:center;padding:24px"><p class="sm mut" style="margin:0">'+esc(v.es)+'</p><p style="font-size:1.5rem;color:var(--ac);margin:8px 0 0">'+esc(v.en)+'</p><div class="row" style="margin-top:12px;justify-content:center"><button data-a="say" data-v="'+esc(v.en)+'">🔊 Escuchar</button><button data-a="slow" data-v="'+esc(v.en)+'">🐢 Más lento</button></div></div><p class="mut" style="margin-top:14px">Escúchala y repítela en voz alta.</p><div class="row"><button class="p" data-a="rvmic">🎤 Pronunciar</button></div><p class="sm mut" role="status">'+micMsg(micst)+'</p>'+(done?'<div class="note" style="margin-top:10px">Se reconoció: <strong style="color:var(--fg)">'+(esc(q.said)||"—")+'</strong><br>'+q.hit+' de '+q.n+' palabras coinciden.'+(q.hit<q.n?" Puedes intentarlo otra vez.":" ¡Muy bien!")+'</div>':'')+'<div class="row" style="margin-top:16px"><button class="p g" data-a="rvnext"'+(done?"":" disabled")+'>'+(d.length?"Continuar":"Terminar")+'</button>'+(stuck&&!done?'<button data-a="rvnext">Omitir</button>':'')+'</div></main>'}
+  if(!d.length){var n=Math.min.apply(null,S.vocab.map(function(v){return v.due}));return '<main><h1>Repaso</h1>'+(PS.rn?'<div class="cd"><h2 class="ct">¡Repaso terminado!</h2><p class="mut">Acertaste '+(PS.rk||0)+' de '+PS.rn+'. Lo que fallaste volverá a salir en unos minutos.</p></div>':'<p>No hay nada pendiente.</p>')+'<p class="mut">Tienes '+S.vocab.length+' guardadas ('+S.vocab.filter(function(v){return v.s}).length+' frases). La próxima vence el '+new Date(n).toLocaleDateString("es",{day:"numeric",month:"long"})+'.</p></main>'}
+  var c=rvCard(),v=c.v,hard=d.filter(weak).length,fb=PS.fb;
+  var tag={mc:"Elige la opción correcta",tr:v.s?"Traduce la frase al inglés":"Escríbelo en inglés",dic:"Escucha y escribe lo que oyes",ord:"Ordena la frase"}[c.m];
+  var h='<main><h1>Repaso</h1>'+(fb?'<div class="fb'+(fb.ok?"":" bad")+'" role="status"><b class="ft">'+(fb.ok?"¡Correcto!":"Era: "+esc(fb.en))+'</b>'+(fb.ok?'':'<p class="sm">'+esc(fb.es||"")+' · volverá a salir pronto</p>')+'</div>':"")+'<p class="mut">Quedan '+d.length+(hard?' · '+hard+' por reforzar':'')+'.</p>';
+  h+='<div class="note" style="text-align:center;padding:28px"><p class="sm mut" style="margin:0 0 8px">'+tag+'</p>';
+  if(c.m==="dic")h+=spkBig(v.en);else h+='<p style="font-size:1.5rem;margin:0;color:var(--fg)">'+esc(v.es)+'</p>';
+  h+='</div>';
+  if(c.m==="mc")h+=c.o.map(function(o){return '<button class="opt" data-a="rvpick" data-v="'+esc(o)+'">'+esc(o)+'</button>'}).join("");
+  else if(c.m==="ord"){h+='<div style="min-height:56px;border-bottom:1px solid var(--line);margin:14px 0">'+c.sel.map(function(w,i){return '<button class="chip" data-a="rvunsel" data-v="'+i+'">'+esc(w)+'</button>'}).join("")+'</div>';var used=c.sel.slice();h+=c.words.map(function(w){var u=used.indexOf(w);if(u>-1){used.splice(u,1);return ""}return '<button class="chip" data-a="rvsel" data-v="'+esc(w)+'">'+esc(w)+'</button>'}).join("")+'<p><button class="p" data-a="rvchk" '+(c.sel.length?"":"disabled")+'>Comprobar</button></p>'}
+  else h+='<input id="rv" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Tu respuesta" placeholder="'+(v.s?"Traduce la frase":"Escríbelo en inglés")+'"><p class="sm mut">💡 Empieza con “'+esc(v.en.charAt(0))+'”'+(v.s?' · '+v.en.split(" ").length+' palabras':' · '+v.en.replace(/ /g,"").length+' letras')+'</p><div class="row" style="margin-top:12px"><button class="p g" data-a="rvchk">Comprobar</button></div>';
+  return h+'</main>';
+}
+function vPron(){
+  var Q=pronQueue(),res=PS.pres&&PS.pres.t?PS.pres:null,frozen=res&&res.ok,t=frozen?res.t:Q.q[0];
+  var h='<main><h1>Pronunciación</h1><p class="mut">Practica primero lo que pronunciaste mal y después palabras nuevas de tu nivel '+esc(S.level||"")+'. Se reconoce con el micrófono; no es una puntuación fonética.</p>';
+  h+='<p class="sm mut">✓ '+Q.done+' dominadas · '+Q.failed.length+' por mejorar · '+Q.fresh+' nuevas</p>';
+  if(!t)return h+'<div class="cd"><h2 class="ct">¡Todo al día!</h2><p class="mut">No tienes palabras pendientes en el nivel '+esc(S.level||"")+'. Las dominadas volverán en una semana para repasarlas.</p></div></main>';
+  var lt=Q.last[t],bad=lt&&!pronOk(lt),tip=Q.tip[t];
+  h+='<div class="cd" style="margin-top:12px"><p class="sm"><span class="badge-ok" style="'+(bad&&!frozen?'color:var(--bad);background:color-mix(in srgb,var(--bad) 15%,transparent)':'')+'">'+(frozen?'✓ ¡Bien pronunciada!':bad?'Por mejorar · último intento '+lt.h+'/'+lt.n:'Nueva')+'</span></p><p style="font-size:'+(t.length>60?"1.2rem":"1.8rem")+';margin:12px 0">'+esc(t)+'</p>'+(tip?'<p class="sm mut">💡 '+esc(tip)+'</p>':'')+'</div>';
+  h+='<div class="row" style="margin-top:12px"><button data-a="say" data-v="'+esc(t)+'">🔊 Escuchar</button><button data-a="slow" data-v="'+esc(t)+'">🐢 Más lento</button>'+(frozen?'':'<button class="p" data-a="pmic" data-v="'+esc(t)+'">🎤 Grabar</button>')+'</div><p class="sm mut" role="status">'+micMsg(micst)+'</p>';
+  if(!canSay())h+='<p class="note">Tu navegador no tiene voz de síntesis.</p>';
+  if(res&&res.t===t)h+='<div class="note" style="margin-top:10px">Se reconoció: <strong style="color:var(--fg)">'+(esc(res.said)||"—")+'</strong><br>'+res.hit+' de '+res.n+' palabras coinciden.'+(res.ok?"":" Escucha el modelo, repite más despacio y vuelve a grabar.")+'</div>';
+  h+='<div class="row" style="margin-top:14px">'+(frozen?'<button class="p g" data-a="pnext">Siguiente</button>':'<button data-a="pskip">Saltar por ahora</button>')+'</div>';
+  if(Q.failed.length>1||(Q.failed.length===1&&Q.failed[0]!==t)){h+='<h2>Por mejorar</h2><div class="list">'+Q.failed.filter(function(x){return x!==t}).slice(0,6).map(function(x){var p=Q.last[x];return '<div class="sm row"><span class="g">'+esc(x.length>50?x.slice(0,47)+"…":x)+'</span><span class="mut">'+p.h+'/'+p.n+' · '+new Date(p.at).toLocaleDateString("es")+'</span></div>'}).join("")+'</div>'}
+  return h+'</main>';
+}
+function vAjustes(){
+  return '<main><div class="row"><h1 class="g">Ajustes</h1><button data-a="go" data-v="inicio">Volver</button></div><label>Nombre<input id="nm" value="'+esc(S.name)+'" maxlength="40"></label><label style="display:block;margin-top:12px">Objetivo diario<select id="gl">'+[5,10,15,30].map(function(m){return '<option value="'+m+'"'+(m===S.goal?" selected":"")+'>'+m+' minutos</option>'}).join("")+'</select></label><label style="display:block;margin-top:12px">Tema<select id="th">'+[["auto","Automático"],["light","Claro"],["dark","Oscuro"]].map(function(o){return '<option value="'+o[0]+'"'+(o[0]===S.theme?" selected":"")+'>'+o[1]+'</option>'}).join("")+'</select></label><div class="row" style="margin-top:20px"><button data-a="retest">Repetir evaluación de nivel</button><button data-a="reset" style="color:var(--bad)">Borrar todos mis datos</button></div>'+vCuenta()+'<p class="sm mut" style="margin-top:14px">'+(USER?"Tu progreso se guarda en tu cuenta y puedes abrirlo desde cualquier dispositivo.":"Tus datos se guardan solo en este navegador. Si borras los datos del sitio o cambias de dispositivo, se pierden.")+'</p></main>';
+}
+var TABS=[["inicio","Inicio"],["aprender","Aprender"],["repaso","Repaso"],["pron","Pronunciar"]];
+function go(v){if(v==="repaso"&&view!=="repaso"){PS.rn=0;PS.rk=0;PS.rc=null}if(v!=="repaso")PS.rr=null;view=v;PS.show=false;PS.fb=null;if(location.hash!=="#"+v)try{location.hash=v}catch(e){}render();window.scrollTo(0,0)}
+function render(){
+  var v=S.level?view:"placement";if(S.level&&(!view||view==="placement"))v="inicio";
+  var gate=!USER&&!GUEST;if(gate)v=AUTH_READY?"login":"boot";
+  var f={login:vLogin,boot:vBoot,placement:vPlacement,inicio:vInicio,aprender:vAprender,leccion:vLeccion,repaso:vRepaso,pron:vPron,ajustes:vAjustes}[v]||vInicio;
+  $("#app").innerHTML=f();
+  var tab=v==="leccion"?"aprender":v==="ajustes"?"":v;document.body.classList.toggle("nonav",!S.level||gate);
+  $("#nav").style.display=S.level&&!gate?"flex":"none";
+  $("#nav").innerHTML='<div class="logo"><span class="lm">E</span><span>English <b>AI</b></span></div>'+TABS.map(function(t){return '<button data-a="go" data-v="'+t[0]+'"'+(t[0]===tab?' aria-current="page"':"")+'>'+ic(t[0],22)+'<span>'+t[1]+'</span></button>'}).join("")+'<button class="set" data-a="go" data-v="ajustes"'+(v==="ajustes"?' aria-current="page"':"")+'>'+ic("ajustes",22)+'<span>Ajustes</span></button>';
+}
+var A={
+  micperm:async function(){
+    var st="";try{st=(await navigator.permissions.query({name:"microphone"})).state}catch(e){}
+    if(st==="denied"){permStatus("El navegador bloqueó el micrófono para esta página. Toca el candado junto a la dirección, elige Permisos o Configuración del sitio, activa Micrófono y recarga. <button class=\"p\" data-a=\"reload\" style=\"min-height:36px;margin-left:6px\">Recargar</button>");return}
+    try{var m=await navigator.mediaDevices.getUserMedia({audio:true});m.getTracks().forEach(function(t){t.stop()});permStatus("Micrófono activado.");if(LASTL)listen(LASTL[0],LASTL[1])}
+    catch(e){permStatus("No se activó el micrófono. Acepta el permiso cuando el navegador lo pida, o actívalo en la configuración del sitio. <button class=\"p\" data-a=\"micperm\" style=\"min-height:36px;margin-left:6px\">Intentar de nuevo</button>")}
+  },
+  reload:function(){location.reload()},
+  rvchk:function(){var c=rvCard();if(!c)return;var e=$("#rv");rvAnswer(c.m==="ord"?c.sel.join(" "):(e?e.value:""))},
+  dismiss:function(){S.fresh=[];save();render()},
+  rvnext:function(){PS.rr=null;PS.rc=null;micst="";render();var t=$("#rv");if(t)t.focus()},
+  hint:function(){var it=R&&R.items[R.i];if(!it||R.res||it.hu||R.hl<1)return;var e=$("#ti");R.dr=e?e.value:"";R.hl--;it.hu=1;render();var t=$("#ti");if(t)t.focus()},
+  lmic:function(){var it=R.items[R.i];if(!it||it.t!=="s"||R.res)return;var cur=R.i;
+    listen(function(said,alts){if(!R||R.i!==cur||R.res)return;said=bestAlt(it.a,said,alts);
+      var cands=[it.a].concat(it.alts||[]),tw=norm(it.a).split(" "),hit=0,best=tw;
+      cands.forEach(function(c){var w=norm(c).split(" "),h=lcs(w,norm(said).split(" "));if(h/w.length>hit/best.length||!hit){hit=h;best=w}});
+      var n=best.length,ok=hit/n>=okT(n)||near(it.a,said,alts);pushPron({t:it.a,h:hit,n:n,at:Date.now()});R.att=(R.att||0)+1;
+      if(ok)check(it.a);else if(R.att>=2)check(said||"—");else{R.sp={said:said,hit:hit,n:n};save();render()}},
+    function(st){micst=st;if(view==="leccion"){var e=$("[role=status]");if(e)e.innerHTML=micMsg(st)}})},
+  lskip:function(){if(!R||R.res)return;R.items.splice(R.i,1);R.sp=null;R.att=0;micst="";if(R.i>=R.items.length)finish();else render()},
+  rvmic:function(){var q=PS.rr;if(!q)return;var t=q.v.en;listen(function(said,alts){said=bestAlt(t,said,alts);var tw=norm(t).split(" "),sw=norm(said).split(" "),hit=lcs(tw,sw);q.said=said;q.hit=hit;q.n=tw.length;pushPron({t:t,h:hit,n:tw.length,at:Date.now()});S.sessions.push({t:Date.now(),s:10,k:"speaking",a:Math.round(hit/tw.length*100)});save();render()},function(st){micst=st;if(view==="repaso"){var e=$("[role=status]");if(e)e.innerHTML=micMsg(st)}})},
+  rvpick:function(d){rvAnswer(d.v)},
+  rvsel:function(d){var c=rvCard();if(c){c.sel.push(d.v);render()}},rvunsel:function(d){var c=rvCard();if(c){c.sel.splice(+d.v,1);render()}},
+  theme:function(){var dk=S.theme==="dark"||(S.theme!=="light"&&matchMedia("(prefers-color-scheme:dark)").matches);S.theme=dk?"light":"dark";document.documentElement.dataset.theme=S.theme;save();render()},
+  go:function(d){go(d.v)},
+  startpt:function(){plStart()},
+  pt:function(d){
+    if(!PS.started||PS.finished||PS.res!==null)return;
+    var it=PS.item,ok=norm(d.v)===norm(it.a);
+    plRecord(ok,d.v);render();
+    if(it.k==="vocabulary"||it.k==="listening")say(it.a);
+  },
+  ptmic:function(){
+    if(!PS.started||PS.finished||PS.res!==null||PS.item.k!=="speaking")return;
+    var it=PS.item;
+    try{speechSynthesis.cancel()}catch(e){}
+    listen(function(said,alts){
+      if(PS.res!==null||PS.item!==it)return;said=bestAlt(it.a,said,alts);
+      var tw=norm(it.a).split(" "),sw=norm(said).split(" "),hit=lcs(tw,sw),ok=hit/tw.length>=okT(tw.length)||near(it.a,said,alts),info={said:said,hit:hit,n:tw.length};
+      PS.att=(PS.att||0)+1;
+      pushPron({t:it.a,h:hit,n:tw.length,at:Date.now()});
+      S.sessions.push({t:Date.now(),s:10,k:"speaking",a:Math.round(hit/tw.length*100)});
+      if(ok||PS.att>=2){PS.sp=info;PS.tr=null;plRecord(ok,said,true)}else{PS.tr=info}
+      save();render();
+    },function(s){micst=s;var e=$("#mst");if(e)e.innerHTML=micMsg(s)});
+  },
+  ptskip:function(){
+    if(!PS.started||PS.finished||PS.res!==null||PS.item.k!=="speaking")return;
+    PS.res={ok:false,ans:"",skip:true};PS.sp=null;render();
+  },
+  ptnext:function(){
+    if(!PS.started||PS.finished||PS.res===null)return;
+    PS.i++;
+    if(PS.i>=PS.n){
+      var best=0;
+      PL_LEVELS.forEach(function(l,i){var d=PS.by[l];if(d&&d.n>=2&&d.ok/d.n>=.6)best=i});
+      // Include the final adaptive position as a tie-breaker, but do not overstate a level with little evidence.
+      PS.result=Math.max(0,Math.min(5,best));PS.finished=true;save();render();return;
+    }
+    PS.res=null;PS.att=0;PS.tr=null;PS.sp=null;micst="";PS.item=plMakeNext();render();
+  },
+  setlevel:function(d){S.level=PL_LEVELS.indexOf(d.v)>=0?d.v:"A1";PS={};save();go("inicio")},
+  retest:function(){S.level=null;PS={};save();render()},
+  lesson:function(d){startLesson(d.v)},
+  pick:function(d){if(!R.res)check(d.v)},
+  sel:function(d){if(!R.res){R.sel.push(d.v);render()}},unsel:function(d){if(!R.res){R.sel.splice(+d.v,1);render()}},
+  chk:function(){var it=R.items[R.i];check(it.t==="o"?R.sel.join(" "):($("#ti").value||""))},
+  next:function(){if(R.i+1>=R.items.length)finish();else{R.i++;R.res=null;R.sel=[];R.sp=null;R.att=0;R.dr="";micst="";render();var nx=R.items[R.i];if(nx&&nx.dict)say(nx.say);var t=$("#ti");if(t)t.focus()}},
+  say:function(d){say(d.v)},slow:function(d){say(d.v,.6)},
+  show:function(){PS.show=true;render()},
+  gr:function(d){var c=rvCard();if(c){var ok=d.v==="1";grade(c.v,ok);S.sessions.push({t:Date.now(),s:8,k:"vocabulary",a:ok?100:0});PS.rl=!!c.v.s;PS.rn=(PS.rn||0)+1;PS.rk=(PS.rk||0)+(ok?1:0);PS.rc=null;save()}PS.show=false;render()},
+  pwtog:function(){var i=document.getElementById("pw");if(i)i.type=i.type==="password"?"text":"password"},
+  pmic:function(d){var t=d.v;listen(function(said,alts){said=bestAlt(t,said,alts);var tw=norm(t).split(" "),sw=norm(said).split(" "),hit=lcs(tw,sw),ok=hit/tw.length>=okT(tw.length)||near(t,said,alts);PS.pres={t:t,said:said,hit:hit,n:tw.length,ok:ok};if(ok)S.xp+=6;pushPron({t:t,h:hit,n:tw.length,at:Date.now()});S.sessions.push({t:Date.now(),s:10,k:"speaking",a:Math.round(hit/tw.length*100)});save();render()},function(st){micst=st;if(view==="pron"){var e=$("[role=status]");if(e)e.innerHTML=micMsg(st)}})},
+  pnext:function(){PS.pres=null;micst="";render();window.scrollTo(0,0)},
+  pskip:function(){var Q=pronQueue();if(Q.q[0]){PS.psk=(PS.psk||[]).concat(Q.q[0])}PS.pres=null;micst="";render()},
+  authmode:function(){authMode=authMode==="up"?"in":"up";var e=$("#em");if(e)authEmail=e.value;authMsg="";render()},
+  guest:function(){GUEST=true;render()},
+  forgot:async function(){
+    var e=$("#em"),em=((e&&e.value)||"").trim();authEmail=em;
+    if(!SB||!em){setAuthMsg("Escribe tu correo arriba y vuelve a tocar el botón.");return}
+    setAuthMsg("Un momento…",true);
+    try{var r=await SB.auth.resetPasswordForEmail(em,{redirectTo:location.href.split("#")[0]});setAuthMsg(r.error?authErr(r.error):"Si el correo existe, te enviamos un enlace para cambiar la contraseña.",!r.error)}
+    catch(x){setAuthMsg("No hay conexión con el servicio. Revisa tu internet.")}
+  },
+  tologin:function(){GUEST=false;render()},
+  login:async function(){
+    if(authBusy||!SB)return;
+    var em=($("#em").value||"").trim(),pw=$("#pw").value||"";authEmail=em;
+    if(!em||pw.length<6){setAuthMsg("Escribe tu correo y una contraseña de al menos 6 caracteres.");return}
+    authBusy=true;var b=$("#lg");if(b)b.disabled=true;setAuthMsg("Un momento…",true);
+    try{
+      var r=authMode==="up"?await SB.auth.signUp({email:em,password:pw}):await SB.auth.signInWithPassword({email:em,password:pw});
+      if(r.error)setAuthMsg(authErr(r.error));
+      else if(r.data&&r.data.session){await onSignedIn(r.data.session.user);authMsg="";view="inicio";render();window.scrollTo(0,0)}
+      else{authMode="in";setAuthMsg("Cuenta creada. Revisa tu correo, confirma el enlace y luego inicia sesión.",true)}
+    }catch(e){setAuthMsg("No hay conexión con el servicio. Revisa tu internet.")}
+    authBusy=false;var b2=$("#lg");if(b2)b2.disabled=false;
+  },
+  syncnow:async function(){DIRTY=true;syncSt="sync";updateSyncBadge();await push()},
+  logout:async function(){
+    if(!confirm("¿Cerrar sesión? Tu progreso queda guardado en tu cuenta."))return;
+    DIRTY=true;await push();
+    if(DIRTY&&!confirm("No se pudo guardar tu último progreso en la nube y se perdería. ¿Cerrar sesión de todos modos?"))return;
+    var u=USER;USER=null;
+    try{await SB.auth.signOut()}catch(e){}
+    clearTimeout(pushT);DIRTY=false;authMsg="";wipeS();try{localStorage.removeItem(K)}catch(e){}
+    document.documentElement.dataset.theme="";view="login";render();window.scrollTo(0,0);
+  },
+  reset:async function(){if(confirm("¿Borrar todo tu progreso"+(USER?" (también el guardado en tu cuenta)":" en este navegador")+"? No se puede deshacer.")){clearTimeout(pushT);DIRTY=false;if(SB&&USER){try{await SB.from("progreso").delete().eq("user_id",USER.id)}catch(e){}}try{localStorage.removeItem(K)}catch(e){}location.reload()}}
+};
+document.addEventListener("click",function(e){var b=e.target.closest("[data-a]");if(b&&A[b.dataset.a])A[b.dataset.a](b.dataset,b)});
+document.addEventListener("input",function(e){if(e.target.id==="nm"){S.name=e.target.value.trim().slice(0,40);save()}});
+document.addEventListener("keydown",function(e){var t=e.target;if(e.key==="Enter"&&(t.id==="em"||t.id==="pw")){e.preventDefault();A.login();return}if(e.key==="Enter"&&t.id==="ti"&&R&&!R.res){e.preventDefault();A.chk()}if(e.key==="Enter"&&t.id==="rv"){e.preventDefault();A.rvchk()}});
+document.addEventListener("change",function(e){var t=e.target,id=t.id;
+  if(id==="pi"){PS.pi=+t.value;PS.res=null;render()}
+  else if(id==="nm"){S.name=t.value.trim().slice(0,40);save()}else if(id==="gl"){S.goal=+t.value;save()}
+  else if(id==="th"){S.theme=t.value;document.documentElement.dataset.theme=t.value==="auto"?"":t.value;save()}});
+window.addEventListener("hashchange",function(){var h=location.hash.slice(1);if(h&&h!==view&&h!=="leccion"&&TABS.concat([["ajustes"]]).some(function(t){return t[0]===h})){view=h;render()}});
+view=(location.hash||"").slice(1)||"inicio";if(view==="leccion")view="inicio";
+render();
+authInit();
+setInterval(function(){if(DIRTY&&USER)push()},30000);
+document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden"&&DIRTY&&USER)push()});
+</script>
+</body>
+</html>
